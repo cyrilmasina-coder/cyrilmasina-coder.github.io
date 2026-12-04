@@ -677,7 +677,7 @@
     wrap.style.zIndex = '120';
     wrap.innerHTML = '<div class="modal-box" role="dialog" aria-modal="true" aria-label="Terms of Use"><h3>Community rules</h3>' +
       '<p class="legal">Afro Vibe has zero tolerance for abusive, hateful, sexual or otherwise objectionable content and users. Report or block anyone from their post, profile or chat; our safety team reviews reports within 24 hours and removes content and accounts that break the rules.</p>' +
-      '<p class="legal">Read the <a href="https://afro-vibe.deed.page/terms.html" data-terms-link target="_blank" rel="noopener">Terms of Use</a> and <a href="https://afro-vibe.deed.page/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>' +
+      '<p class="legal">Read the <a href="https://afrovibe.co/terms.html" data-terms-link target="_blank" rel="noopener">Terms of Use</a> and <a href="https://afrovibe.co/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>' +
       '<button type="button" id="avTermsAgree" style="width:100%;">I agree</button></div>';
     document.body.appendChild(wrap);
     document.getElementById('avTermsAgree').onclick = function () {
