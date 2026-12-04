@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["G48DPVAKFS.app.afrovibe.mzansi"],
+        "components": [
+          { "/": "/auth-callback.html" },
+          { "/": "/app/*" },
+          { "/": "/p/*" }
+        ]
+      }
+    ]
+  }
+}
