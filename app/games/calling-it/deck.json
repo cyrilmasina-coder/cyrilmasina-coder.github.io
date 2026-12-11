@@ -1,0 +1,1441 @@
+{
+  "name": "Calling It",
+  "version": "1.4",
+  "notes": "Adult 18+ party deck for Calling It. Suggestive, not explicit. Consensual, table-safe dares. No minors, no illegal or harmful prompts. Talk about yourself; do not name or expose anyone who is not playing. Primary mode: warmup, spicy, couples, nofilter, kissandtell, neverhaveiever. Secondary tone tags: flirty, kinky, cheeky. Never Have I Ever Mild (1–20) is free in the base deck. The Spicy 18+ round (21–40, 56–58, 59–83) is a paid pack (id nhiespicy, £2.99 / R59, Coming soon). Numbers 41–55 were not in the source list and were not invented.",
+  "truths": [
+    {
+      "id": "t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the most embarrassing time you were caught getting intimate?",
+      "couples": false,
+      "source": "sample",
+      "mode": "spicy"
+    },
+    {
+      "id": "t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever lied to avoid hooking up with someone? Why?",
+      "couples": false,
+      "source": "sample",
+      "mode": "spicy"
+    },
+    {
+      "id": "t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever faked interest to keep a date going? Explain.",
+      "couples": false,
+      "source": "sample",
+      "mode": "warmup"
+    },
+    {
+      "id": "t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's a dating red flag you have ignored and later regretted?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever used a fake name, or a vague story, on a night out?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the worst pickup line you have ever actually tried?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the most awkward almost-kiss of your life?",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever been on a date you spent the whole time planning your exit?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever pretended to know a song, a film, or a person just to seem cooler?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's a compliment you still think about, years later?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever googled someone after meeting them once? Be honest about how far you scrolled.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the most embarrassing thing currently on your camera roll? You can describe it, not show it.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever accidentally liked an old photo while lurking? What happened next?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's a rumour about you that is more interesting than the truth?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Who here would be the most chaotic person to be stuck in a lift with after midnight?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever sent a message to the wrong person and wanted the floor to swallow you?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's a dating-app opening line you have sent, received, or badly wanted to send?",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "t18",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Which ex would you still hook up with if you knew nobody would find out?",
+      "couples": true,
+      "couplesText": "If nobody would ever find out, is there an unfinished story either of you still thinks about? You may pass.",
+      "source": "sample",
+      "mode": "couples"
+    },
+    {
+      "id": "t19",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's the riskiest place you've ever been intimate?",
+      "couples": false,
+      "source": "sample",
+      "mode": "spicy"
+    },
+    {
+      "id": "t20",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Who in this group is the biggest flirt when you're out?",
+      "couples": true,
+      "couplesText": "Look at each other: who is the bigger flirt when you're out, and who has to admit it first?",
+      "mode": "couples"
+    },
+    {
+      "id": "t21",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's the most daring place you've ever kissed someone?",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t22",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "If you had to go on four dates with someone in this room who you're not already with, who and why?",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t23",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What is one thing you find attractive that you'd be embarrassed to admit out loud?",
+      "couples": true,
+      "couplesText": "Each of you: name one thing you find attractive about the other that you don't say enough.",
+      "mode": "couples"
+    },
+    {
+      "id": "t24",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Who here do you think is the most confident behind closed doors — and they can't vote for themselves?",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t25",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "If the lights went out right now, whose hand would you hope to find first?",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t26",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's a look someone gave you that you still think about?",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t27",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever stayed in a relationship mainly because the chemistry was good?",
+      "couples": true,
+      "couplesText": "Have you two ever stayed together mainly because the chemistry was good? Be honest with each other, then the table.",
+      "mode": "couples"
+    },
+    {
+      "id": "t28",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's the first thing you notice about someone you're attracted to?",
+      "couples": true,
+      "couplesText": "Each of you: what's the first thing you noticed about the other?",
+      "mode": "couples"
+    },
+    {
+      "id": "t29",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's a flirty text you've wanted to send and deleted instead?",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t30",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever had a crush on a friend's sibling, housemate, or coworker? No surnames, no gossip.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t31",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What kind of night would immediately get your attention — quiet, wild, or somewhere in between?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t32",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Who here would you slow-dance with if a song started right now?",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "t33",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's the most romantic thing anyone has ever done for you — or that you've done for someone?",
+      "couples": true,
+      "couplesText": "What's the most romantic thing one of you has done for the other? The other person has to confirm or deny the details.",
+      "mode": "couples"
+    },
+    {
+      "id": "t34",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "When did you last get butterflies, and who caused them? First names only, and be kind.",
+      "couples": true,
+      "couplesText": "When did you two last get butterflies around each other? Tell the table one true detail.",
+      "mode": "couples"
+    },
+    {
+      "id": "t35",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's a sexual fantasy you've never told anyone here?",
+      "couples": true,
+      "couplesText": "Each of you: share a fantasy you've never told this person. They may pass. Keep it non-explicit.",
+      "source": "sample",
+      "mode": "couples"
+    },
+    {
+      "id": "t36",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "Do you have a secret turn-on most people wouldn't guess?",
+      "couples": false,
+      "source": "sample",
+      "mode": "nofilter"
+    },
+    {
+      "id": "t37",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "Would you rather be in charge for a night, or happily let someone else lead?",
+      "couples": true,
+      "couplesText": "Between the two of you, who would rather be in charge for a night — and is that the truth?",
+      "mode": "couples"
+    },
+    {
+      "id": "t38",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's a rule you'd be curious to try in private — only if everyone involved agreed?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t39",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's a costume or outfit you'd only wear behind closed doors?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t40",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "Is there a word or phrase that instantly gets your attention?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t41",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's something you've been curious about but haven't asked a partner for?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t42",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "Lights on, lights off, or candlelight — and why?",
+      "couples": true,
+      "couplesText": "Lights on, lights off, or candlelight — you both have to answer, then find a compromise out loud.",
+      "mode": "couples"
+    },
+    {
+      "id": "t43",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "Have you ever role-played, or would you, given the right person and a clear yes?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t44",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's a boundary of yours that people might not guess?",
+      "couples": true,
+      "couplesText": "Each of you: share a boundary the other should always respect. The table hears it so it is on the record.",
+      "mode": "couples"
+    },
+    {
+      "id": "t45",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "If you had a locked drawer, what kind of thing would be in it? No need to be graphic.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t46",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's more tempting: being surprised, or making a detailed plan?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t47",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "Have you ever used a safe word, or talked about one? How did that conversation go?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t48",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's a 'maybe someday' you'd only admit after a drink?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t49",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "Who here seems like they'd be unexpectedly adventurous, and what gave it away?",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "t50",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's one thing that would be an immediate yes for you, and one that would be a hard no?",
+      "couples": true,
+      "couplesText": "Each of you: one immediate yes, and one hard no. Listen all the way through before you reply.",
+      "mode": "couples"
+    },
+    {
+      "id": "kt01",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the shortest amount of time you'd known someone before you kissed them?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt02",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever gone back to an ex for one more kiss, telling yourself it wouldn't mean anything?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt03",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the most public place you've ever kissed someone? Describe the setting, not the person.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt04",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever kissed two different people in the same night? No names unless they're playing.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt05",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's a kiss you still think about — and wish you didn't?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt06",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever pretended a kiss was a one-off when you wanted it to happen again?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt07",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the most surprising kiss of your life, and what made it surprising? No names if they're not here.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt08",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever sent a late-night 'you up?' style message after promising yourself you were done with someone?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt09",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's a dating secret you've never told this table — about your own behaviour, not anyone else's?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt10",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever leftover-texted an ex and then watched the typing dots with instant regret?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt11",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's the biggest story you've told yourself about 'it was just a kiss'?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt12",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever kissed someone mainly to make someone else jealous? Don't name anyone who isn't playing.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt13",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the most awkward first kiss you've ever had, start to finish?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt14",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever hooked up with someone and then pretended, the next day, that it was more casual than it felt?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt15",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's a red flag you ignored because the kissing was that good?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt16",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever been the one to lean in first, and completely misread the room?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt17",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's the longest you've gone without kissing anyone — and what ended the drought?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt18",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever kissed someone you had, firmly and out loud, sworn you would never kiss?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt19",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's a hookup story you still edit when you tell it? What do you leave out? Keep it non-graphic.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt20",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever kept a dating-app chat going with someone after you'd already started seeing somebody else?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt21",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's the riskiest place you've made out, short of anything that would have got you in real trouble?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt22",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever written a message, stared at it, deleted it, and then sent it anyway? Who was it for — in type, not by name?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt23",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's the most cinematic kiss of your life, and how un-cinematic was the bit just after?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt24",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever hooked up with someone from a friendship group and then had to act normal the next morning? No names if they're not here.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt25",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's a type you keep going back to, even though you know how that story ends?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt26",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever given someone a goodbye kiss that wasn't really goodbye?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt27",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the pettiest reason you've ever ended a kiss, a date, or a talking stage?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt28",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever kissed someone on a dare, and then wanted a second one when nobody was watching?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt29",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's a secret from a past relationship that is about your own behaviour, not theirs?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt30",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever liked someone in this room and kissed around the subject rather than kissed them? You can leave out who.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt31",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's the most embarrassing thing that's happened mid-kiss or mid-makeout? Keep it non-graphic.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt32",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever gone home with someone and spent the walk talking yourself into it — or out of it?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt33",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "What's a dating-profile line, photo, or bio you've used that was doing a lot of heavy lifting?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt34",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "Have you ever asked 'what are we?' and not liked the answer?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt35",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's a near-kiss that still annoys you because it never happened?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt36",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever been intimate with someone and then seen them in a totally ordinary place, like a shop, and not known where to look?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt37",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "What's the most last-minute change of plan that's ended in a kiss or a hookup?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt38",
+      "type": "truth",
+      "tone": "cheeky",
+      "text": "Have you ever told a friend you were 'just talking' to someone when it was clearly more than that?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt39",
+      "type": "truth",
+      "tone": "flirty",
+      "text": "What's a kiss, hookup, or date you'd score completely differently now than you did at the time?",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "kt40",
+      "type": "truth",
+      "tone": "kinky",
+      "text": "Have you ever kept a souvenir, a text thread, or a song that still belongs to someone you don't talk to? What is it — without naming them?",
+      "couples": false,
+      "mode": "kissandtell"
+    }
+  ],
+  "dares": [
+    {
+      "id": "d01",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Send a flirty GIF or message, within pre-agreed boundaries, to a volunteer's contact — and only with that volunteer's clear permission. If they say no, skip this dare with no extra penalty.",
+      "couples": false,
+      "source": "sample",
+      "mode": "spicy"
+    },
+    {
+      "id": "d02",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Demonstrate your best seductive walk for 15 seconds.",
+      "couples": false,
+      "source": "sample",
+      "mode": "spicy"
+    },
+    {
+      "id": "d03",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Describe in detail, and tastefully, how you'd set up a perfect date. It must include a romantic or suggestive hint.",
+      "couples": true,
+      "couplesText": "Together, describe a perfect date night. Alternate sentences. It must include one romantic or suggestive hint.",
+      "source": "sample",
+      "mode": "couples"
+    },
+    {
+      "id": "d04",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Give someone a 20-second compliment focused on attraction. No touching.",
+      "couples": true,
+      "couplesText": "Facing each other, take turns giving a twenty-second compliment focused on attraction. No touching unless both clearly agree.",
+      "source": "sample",
+      "mode": "couples"
+    },
+    {
+      "id": "d05",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Role-play a flirty pickup line on someone chosen by the group. They can laugh, decline, or reply.",
+      "couples": false,
+      "source": "sample",
+      "mode": "spicy"
+    },
+    {
+      "id": "d06",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Hold eye contact with the person on your left for twenty seconds, then tell them one thing you find attractive about them. No touching.",
+      "couples": true,
+      "couplesText": "Hold eye contact for twenty seconds, then each say one thing you like about the other.",
+      "mode": "couples"
+    },
+    {
+      "id": "d07",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Choose someone and tell the table your idea of a perfect second date with them.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d08",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Slow-dance in place for one short chorus of a song the group picks. No touching unless both people clearly agree.",
+      "couples": true,
+      "couplesText": "Slow-dance together for one short chorus if you both agree. If either person says no, do a dramatic air-dance side by side instead.",
+      "mode": "couples"
+    },
+    {
+      "id": "d09",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Let the table rewrite your dating-app first message out loud. You have to read their version in a serious voice.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d10",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Sit beside the person the group chooses (they may decline) and tell them, in one sentence, why they'd be a dangerous person to like.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d11",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Blow a kiss to the person sitting furthest from you.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d12",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Pick a song that feels like your flirting style and play twenty seconds of it — or hum it if the phone stays down.",
+      "couples": true,
+      "couplesText": "Choose a song that fits you as a pair and play or hum fifteen seconds of it.",
+      "mode": "couples"
+    },
+    {
+      "id": "d13",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Give the person on your right a tasteful nickname based on something attractive about them. They may refuse the name.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d14",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Look at someone the group chooses and describe the outfit you'd want them to wear on a date. Keep it fully dressed.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d15",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Ask someone a yes-or-no flirty question. They may pass. If they answer, the table moves on — no follow-up pressure.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d16",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Trade seats with your crush-of-the-moment in this room. They can decline; if they do, you take the drink penalty instead.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d17",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Tell the table your signature move for catching someone's eye, then demonstrate it once. No touching.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d18",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Whisper the naughtiest thing you'd do to the person on your right, in a soft voice. They may decline to hear it; if they do, compliment them instead and move on.",
+      "couples": true,
+      "couplesText": "Each whisper to the other, if they agree to hear it, the naughtiest thing you'd like to do later. Either of you may decline to hear or speak.",
+      "source": "sample",
+      "mode": "couples"
+    },
+    {
+      "id": "d19",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Ask a volunteer if you may whisper a rule you'd want for a private night. If they say no, skip with no extra penalty.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d20",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "The group picks a tasteful role: 'in charge' or 'being led'. Act out a fifteen-second greeting in that role. No touching.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d21",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Name a safe word you'd actually use, and explain why in one sentence.",
+      "couples": true,
+      "couplesText": "Agree a safe word you two would actually use, say it out loud, and explain it in one sentence each.",
+      "mode": "couples"
+    },
+    {
+      "id": "d22",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Draw, on paper or in the air, a symbol of something you're into. The table gets one guess. You may decline to confirm.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d23",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Let someone the group chooses suggest a slightly daring, still fully clothed, five-second freeze pose. You may refuse and take the penalty instead.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d24",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Tell the table whether you'd rather give or receive a long, slow massage. Then offer a ten-second shoulder massage only if the other person clearly agrees.",
+      "couples": true,
+      "couplesText": "Offer each other a ten-second shoulder massage. Only go ahead if both people clearly say yes.",
+      "mode": "couples"
+    },
+    {
+      "id": "d25",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Describe, without being graphic, the atmosphere of a room you'd want for a private night: light, music, and one rule.",
+      "couples": true,
+      "couplesText": "Together, design the atmosphere of a private night: light, music, and one rule. Alternate details.",
+      "mode": "couples"
+    },
+    {
+      "id": "d26",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Choose someone and ask for permission to whisper a secret preference. If they say no, compliment them instead.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d27",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "The table writes a one-line, tasteful role-play scenario. You read it out in character for fifteen seconds. Anyone can veto the line before you start.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d28",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Admit one thing that would immediately be a yes for you, and one that would be a hard no.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d29",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Hold a cold glass (or an ice cube, if you have one) and keep a straight face while you tell a suggestive two-line story. Keep it non-explicit.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d30",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Let the group vote on a playful title for you tonight — for example 'in charge', 'trouble', or 'untouchable'. Wear it for one round.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d31",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Set one consent rule out loud that the table has to respect for the rest of the game.",
+      "couples": true,
+      "couplesText": "Together, set one consent rule the table has to respect for the rest of the game.",
+      "mode": "couples"
+    },
+    {
+      "id": "d32",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Show your best 'come here' gesture, then immediately show your best 'that's close enough' gesture.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d33",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Without naming anything graphic, list three ingredients of a night you'd call adventurous.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d34",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Ask a volunteer if you may say one tasteful sentence about what you'd do with a free evening and a locked door. If they decline, skip with no extra penalty.",
+      "couples": false,
+      "mode": "nofilter"
+    },
+    {
+      "id": "d35",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Swap one non-intimate clothing accessory with someone for one round. Both people must agree. No clothing removal.",
+      "couples": true,
+      "couplesText": "Swap one non-intimate accessory with each other for one round. Both must agree. No clothing removal.",
+      "source": "sample",
+      "mode": "couples"
+    },
+    {
+      "id": "d36",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Let the table look at your lock-screen for five seconds. You may cover anything you're not willing to share.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d37",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Do your best impression of someone at this table trying to be seductive. Keep it kind, never cruel.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d38",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Speak in a movie-trailer voice and announce your 'romantic reputation' for twenty seconds.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d39",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "The person to your left asks you a yes-or-no question. You must answer, then they say whether you sounded honest.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d40",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Make up a fake dating-profile bio for the person on your right — they can veto one line.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d41",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Offer a group photo. Anyone can opt out, and no one is added to a chat or story without a clear yes.",
+      "couples": true,
+      "couplesText": "Take a two-person photo only if you both want it. No posting unless you both say yes later.",
+      "mode": "couples"
+    },
+    {
+      "id": "d42",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Put your phone in the middle, face down, for one round. If you check it, you take the drink penalty.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d43",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Tell a thirty-second story about a disastrous date — true or invented. The table votes which it was.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d44",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Kiss the back of your own hand in the most over-the-top way you can manage.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d45",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Let the group choose your walk-on song, then do a five-second entrance.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d46",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Confess a tiny, useless talent and demonstrate it.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d47",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Swap seats with someone opposite you and introduce yourself as them for one turn. They may refuse.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d48",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Draw a quick map of a perfect night out on a napkin or in the notes app, and present it.",
+      "couples": false,
+      "mode": "warmup"
+    },
+    {
+      "id": "d49",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Ask the table to vote: are you more trouble or more charm? Defend yourself in one sentence.",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "d50",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Give a dramatic toast to 'bad decisions we will not actually make tonight.'",
+      "couples": false,
+      "mode": "spicy"
+    },
+    {
+      "id": "ktd01",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Tell the table the first letter only of the name attached to your most memorable kiss. If that person is in the room, you may say it's them — only with their okay.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd02",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Act out your first-kiss body language — the lean-in, the hesitation — for ten seconds. No touching anyone.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd03",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Rate your own kissing reputation out of ten, then let the table guess whether you're underselling it.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd04",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Describe, without names, the setting of your last kiss in three details. The table gets one guess at how recent it was.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd05",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Pick a song that still reminds you of a kiss or a talking stage, and play or hum fifteen seconds of it.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd06",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Give a twenty-second toast to 'the ones we will not be naming tonight.'",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd07",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Hold up your lock screen, or a playlist title that still has history on it, for five seconds. You may cover anything you're not willing to share, or decline and take the drink instead.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd08",
+      "type": "dare",
+      "tone": "flirty",
+      "text": "Do your best cinematic slow-motion almost-kiss with the air, then immediately ruin it with the awkward real-life version.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd09",
+      "type": "dare",
+      "tone": "cheeky",
+      "text": "Let the table write a one-line dating-app bio for you based only on what they've learned tonight. You can veto one phrase.",
+      "couples": false,
+      "mode": "kissandtell"
+    },
+    {
+      "id": "ktd10",
+      "type": "dare",
+      "tone": "kinky",
+      "text": "Ask a volunteer if you may whisper whether your last kiss was a good idea. If they decline to hear it, compliment someone in the room instead.",
+      "couples": false,
+      "mode": "kissandtell"
+    }
+  ],
+  "modes": [
+    {
+      "id": "warmup",
+      "label": "Warm-up",
+      "blurb": "Ice-breakers and cheeky secrets. Start here."
+    },
+    {
+      "id": "spicy",
+      "label": "Spicy",
+      "blurb": "Flirting, chemistry, and slightly dangerous honesty."
+    },
+    {
+      "id": "couples",
+      "label": "Couples",
+      "blurb": "Two players in the hot seat together."
+    },
+    {
+      "id": "nofilter",
+      "label": "No Filter",
+      "blurb": "The most outrageous cards still allowed at the table."
+    },
+    {
+      "id": "kissandtell",
+      "label": "Kiss and Tell",
+      "blurb": "Spill a story about your own kisses, hookups or exes. Refuse and you drink — or take a dare."
+    },
+    {
+      "id": "neverhaveiever",
+      "label": "Never Have I Ever",
+      "blurb": "One statement at a time. If you’ve done it, you drink. The table can call out a lie."
+    }
+  ],
+  "never": [
+    {
+      "id": "nhie01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 1,
+      "text": "Never have I ever drunk-texted an ex and immediately regretted it."
+    },
+    {
+      "id": "nhie02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 2,
+      "text": "Never have I ever called someone the wrong name during a date."
+    },
+    {
+      "id": "nhie03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 3,
+      "text": "Never have I ever pretended to be on my phone to avoid talking to someone."
+    },
+    {
+      "id": "nhie04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 4,
+      "text": "Never have I ever eaten food off the floor and felt totally fine about it."
+    },
+    {
+      "id": "nhie05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 5,
+      "text": "Never have I ever lied about watching a show so I could join the conversation."
+    },
+    {
+      "id": "nhie06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 6,
+      "text": "Never have I ever started a diet on a Monday and quit by Tuesday."
+    },
+    {
+      "id": "nhie07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 7,
+      "text": "Never have I ever blamed a fart on a pet."
+    },
+    {
+      "id": "nhie08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 8,
+      "text": "Never have I ever bought something online at 2am and forgotten about it until it arrived."
+    },
+    {
+      "id": "nhie09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 9,
+      "text": "Never have I ever cried at a commercial."
+    },
+    {
+      "id": "nhie10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 10,
+      "text": "Never have I ever snuck food into a cinema like a professional."
+    },
+    {
+      "id": "nhie11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 11,
+      "text": "Never have I ever fallen asleep in a meeting and tried to cover it up."
+    },
+    {
+      "id": "nhie12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 12,
+      "text": "Never have I ever walked into a room, forgot why, and walked back out."
+    },
+    {
+      "id": "nhie13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 13,
+      "text": "Never have I ever Googled myself."
+    },
+    {
+      "id": "nhie14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 14,
+      "text": "Never have I ever said “I’m five minutes away” while still at home."
+    },
+    {
+      "id": "nhie15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 15,
+      "text": "Never have I ever convinced myself I was sick just to skip something."
+    },
+    {
+      "id": "nhie16",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 16,
+      "text": "Never have I ever pretended to laugh at a joke I didn’t understand."
+    },
+    {
+      "id": "nhie17",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 17,
+      "text": "Never have I ever bought a gym membership I stopped using within a month."
+    },
+    {
+      "id": "nhie18",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 18,
+      "text": "Never have I ever been caught talking to myself in public."
+    },
+    {
+      "id": "nhie19",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 19,
+      "text": "Never have I ever rehearsed an argument in the shower… and won."
+    },
+    {
+      "id": "nhie20",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "n": 20,
+      "text": "Never have I ever made a face at someone and hoped they didn’t see it."
+    }
+  ]
+}

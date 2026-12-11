@@ -1,0 +1,448 @@
+{
+  "id": "football",
+  "sku": "pack_football",
+  "playSku": "pack_football",
+  "stripePriceId": null,
+  "title": "Football",
+  "blurb": "Fan banter, not insults. PSL, EPL and AFCON energy: derbies, jerseys, watch parties, and the friend who 'just knows'. Keep it fun, keep it kind, keep it 18+ cheeky where it fits.",
+  "flag": "",
+  "group": "nights",
+  "country": null,
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "football-t02",
+    "football-t07",
+    "football-n01"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "football-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Which club or national team has your heart, and when did that actually start?"
+    },
+    {
+      "id": "football-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "PSL, EPL, AFCON or a local pitch — where's the football that feels most like home to you?"
+    },
+    {
+      "id": "football-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "What's the most dramatic watch-party or tavern reaction you've ever had, honestly?"
+    },
+    {
+      "id": "football-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Have you ever changed a jersey, a scarf or a plan because of a derby day?"
+    },
+    {
+      "id": "football-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "What's a rivalry you can talk about with love, without talking down to anyone at this table?"
+    },
+    {
+      "id": "football-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Have you ever explained offside, VAR, or 'that was never a card' at a volume that surprised you?"
+    },
+    {
+      "id": "football-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "What's your honest AFCON or tournament memory that still gives you goosebumps?"
+    },
+    {
+      "id": "football-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Have you ever missed a social plan because kick-off was sacred?"
+    },
+    {
+      "id": "football-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Which player, past or present, made you proud to watch?"
+    },
+    {
+      "id": "football-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "What's a stadium, lounge or living-room ritual you have to do on match day?"
+    },
+    {
+      "id": "football-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Have you ever had a flirt, a look or a date that started because a match was on?"
+    },
+    {
+      "id": "football-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "What's the kindest banter you've received from a rival fan?"
+    },
+    {
+      "id": "football-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Have you ever worn a jersey in a city where it was a brave choice?"
+    },
+    {
+      "id": "football-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "What's a final, a qualifier or a last-minute goal you can still narrate?"
+    },
+    {
+      "id": "football-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Have you ever pretended you 'don't really follow' and then been very loud?"
+    },
+    {
+      "id": "football-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Tell a proud, small story of a time the team — club or country — made a whole room feel like family."
+    },
+    {
+      "id": "football-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "What's your food or drink order that means the match has started?"
+    },
+    {
+      "id": "football-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Have you ever forgiven a friend for supporting the other side, or not quite?"
+    },
+    {
+      "id": "football-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "What's a childhood football memory — dusty pitch, school team, TV on a Saturday — you still hold?"
+    },
+    {
+      "id": "football-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "If you could take this table to one fixture, which one, and why?"
+    }
+  ],
+  "dares": [
+    {
+      "id": "football-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Do a ten-second commentary of an imaginary last-minute goal, without insulting any team."
+    },
+    {
+      "id": "football-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Stand and sing or hum a chant or hook you actually know, then sit down gracefully."
+    },
+    {
+      "id": "football-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Toast 'to the beautiful game' in one sentence that doesn't start a fight."
+    },
+    {
+      "id": "football-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Tell Player 2 a genuine compliment about their team, or about how they support, with respect."
+    },
+    {
+      "id": "football-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Show your 'it's in' face and your 'how is that not a foul' face."
+    },
+    {
+      "id": "football-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Name three football rules you would teach a new fan, quickly and kindly."
+    },
+    {
+      "id": "football-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Sell your team to the table in fifteen seconds, pride only, no slander."
+    },
+    {
+      "id": "football-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Do a respectful handshake or celebration you would actually do after a goal."
+    },
+    {
+      "id": "football-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Let the table guess your team from three clues. No insults if they guess wrong."
+    },
+    {
+      "id": "football-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Describe the perfect match-day plate or snack in one sentence."
+    },
+    {
+      "id": "football-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Offer a truce toast to every fan at this table."
+    },
+    {
+      "id": "football-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Mimic a commentator you grew up on, kindly, for five seconds."
+    },
+    {
+      "id": "football-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Point to the player who would be the most dramatic in a watch party, and say why, kindly."
+    },
+    {
+      "id": "football-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Give a one-line appreciation of a rival team's quality. You can do it."
+    },
+    {
+      "id": "football-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "football",
+      "text": "Lead a three-second 'ole' or cheer that the whole table can join if they want."
+    }
+  ],
+  "never": [
+    {
+      "id": "football-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 1,
+      "text": "Never have I ever shouted at a screen as if the players could hear me."
+    },
+    {
+      "id": "football-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 2,
+      "text": "Never have I ever worn a jersey to bed, to the shops, or into an argument."
+    },
+    {
+      "id": "football-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 3,
+      "text": "Never have I ever skipped a plan because kick-off was not negotiable."
+    },
+    {
+      "id": "football-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 4,
+      "text": "Never have I ever cried, just a little, at a goal or an anthem."
+    },
+    {
+      "id": "football-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 5,
+      "text": "Never have I ever explained VAR with my whole chest."
+    },
+    {
+      "id": "football-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 6,
+      "text": "Never have I ever sat next to a rival fan and still had a good time."
+    },
+    {
+      "id": "football-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 7,
+      "text": "Never have I ever planned a date or a look around a match."
+    },
+    {
+      "id": "football-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 8,
+      "text": "Never have I ever pretended I was calm in the last five minutes."
+    },
+    {
+      "id": "football-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 9,
+      "text": "Never have I ever travelled, or wanted to travel, just for a fixture."
+    },
+    {
+      "id": "football-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 10,
+      "text": "Never have I ever called a friend only to scream about a goal."
+    },
+    {
+      "id": "football-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 11,
+      "text": "Never have I ever kissed someone while a match was on, or just after full time."
+    },
+    {
+      "id": "football-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 12,
+      "text": "Never have I ever said 'it's only football' and not meant it."
+    },
+    {
+      "id": "football-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 13,
+      "text": "Never have I ever kept a ticket, a scarf or a shirt like it was an archive."
+    },
+    {
+      "id": "football-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 14,
+      "text": "Never have I ever changed my voice for a chant."
+    },
+    {
+      "id": "football-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "football",
+      "n": 15,
+      "text": "Never have I ever forgiven a last-minute heartbreak enough to watch the next one."
+    }
+  ]
+}

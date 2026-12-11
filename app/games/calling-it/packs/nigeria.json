@@ -1,0 +1,448 @@
+{
+  "id": "nigeria",
+  "sku": "pack_nigeria",
+  "playSku": "pack_nigeria",
+  "stripePriceId": null,
+  "title": "Nigeria",
+  "blurb": "Afrobeats, owambe energy, jollof debates, Nollywood, mama's pot and 'how far'. Pride for the table at home, and a soft place to land if you're abroad.",
+  "flag": "🇳🇬",
+  "group": "country",
+  "country": "ng",
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "nigeria-t02",
+    "nigeria-t04",
+    "nigeria-n01"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "nigeria-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's the pot from home you would book a flight for?"
+    },
+    {
+      "id": "nigeria-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Which afrobeats record still changes the temperature of a room for you?"
+    },
+    {
+      "id": "nigeria-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's a secondary-school memory you can still see clearly?"
+    },
+    {
+      "id": "nigeria-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "How do you honestly take your jollof — and who in your life is not allowed to cook it for you?"
+    },
+    {
+      "id": "nigeria-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Lagos, Abuja, Port Harcourt, Enugu, Ibadan, Kano or home-home — which place holds you, and why?"
+    },
+    {
+      "id": "nigeria-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's a line your parent or aunty says that you can hear before they finish it?"
+    },
+    {
+      "id": "nigeria-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's a Nollywood or BBN moment you still quote?"
+    },
+    {
+      "id": "nigeria-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Have you ever said 'I'm coming' and not moved for a serious amount of time?"
+    },
+    {
+      "id": "nigeria-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's your suya, puff puff or late-night food order when you miss home?"
+    },
+    {
+      "id": "nigeria-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Which artist or choir made you proud to say this sound is ours?"
+    },
+    {
+      "id": "nigeria-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's an owambe or wedding memory that still makes you smile?"
+    },
+    {
+      "id": "nigeria-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Have you ever packed pepper, spices or a snack in your luggage like it was important documents?"
+    },
+    {
+      "id": "nigeria-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's a respectful greeting or title you were taught, and do you still use it?"
+    },
+    {
+      "id": "nigeria-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Have you ever locked eyes with someone when the DJ played the song that always does it?"
+    },
+    {
+      "id": "nigeria-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's a Sunday-rice or after-church plate you can taste just by thinking about it?"
+    },
+    {
+      "id": "nigeria-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Tell a small, proud story of a time the Nigerian in you showed up well."
+    },
+    {
+      "id": "nigeria-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's a nickname only family is allowed to use?"
+    },
+    {
+      "id": "nigeria-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Have you ever explained 'how far' or 'no wahala' and watched it lose its flavour in translation?"
+    },
+    {
+      "id": "nigeria-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Which aroma — stew, incense, perfume, fried plantain — takes you home in one second?"
+    },
+    {
+      "id": "nigeria-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "What's the first thing you want when you land, besides family?"
+    }
+  ],
+  "dares": [
+    {
+      "id": "nigeria-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Hum an afrobeats or highlife line and let the table guess the song."
+    },
+    {
+      "id": "nigeria-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Describe your perfect jollof or Sunday plate in one shameless sentence."
+    },
+    {
+      "id": "nigeria-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Greet Player 2 with a proper, respectful hello — the way you were taught."
+    },
+    {
+      "id": "nigeria-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Teach two dance steps you would actually do when the right song lands."
+    },
+    {
+      "id": "nigeria-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Give the table your best 'how far?' and mean it as a real check-in."
+    },
+    {
+      "id": "nigeria-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Say a proverb or parent-line from home, then translate it in one sentence."
+    },
+    {
+      "id": "nigeria-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Sell your city or hometown to the table in fifteen seconds, with pride."
+    },
+    {
+      "id": "nigeria-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Do your 'I'm coming' voice, then confess how long it usually takes."
+    },
+    {
+      "id": "nigeria-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Name three Naija kitchen staples you would not live without."
+    },
+    {
+      "id": "nigeria-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Kindly mimic the way a parent called you when the food was ready."
+    },
+    {
+      "id": "nigeria-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Toast the table like it's a small owambe, in one warm sentence."
+    },
+    {
+      "id": "nigeria-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Show the face you make when someone talks over a song you love — then let the song win."
+    },
+    {
+      "id": "nigeria-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Let the table give you a playful nickname for this round. You may veto one."
+    },
+    {
+      "id": "nigeria-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Point to the player who would last longest on a dance floor at a wedding, and say why, kindly."
+    },
+    {
+      "id": "nigeria-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "nigeria",
+      "text": "Offer a genuine compliment in the sweetest Naija way you can, without overdoing it."
+    }
+  ],
+  "never": [
+    {
+      "id": "nigeria-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 1,
+      "text": "Never have I ever said 'I'm coming' when I had not stood up."
+    },
+    {
+      "id": "nigeria-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 2,
+      "text": "Never have I ever argued, with love, about whose jollof is actually better."
+    },
+    {
+      "id": "nigeria-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 3,
+      "text": "Never have I ever danced until my feet asked for a meeting."
+    },
+    {
+      "id": "nigeria-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 4,
+      "text": "Never have I ever cried because a song from home found me in a foreign place."
+    },
+    {
+      "id": "nigeria-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 5,
+      "text": "Never have I ever gone back for more stew and called it a small scoop."
+    },
+    {
+      "id": "nigeria-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 6,
+      "text": "Never have I ever packed pepper or a snack from home like it was treasure."
+    },
+    {
+      "id": "nigeria-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 7,
+      "text": "Never have I ever felt taller when our music came on in a room of strangers."
+    },
+    {
+      "id": "nigeria-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 8,
+      "text": "Never have I ever stayed at an owambe longer than I told myself I would."
+    },
+    {
+      "id": "nigeria-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 9,
+      "text": "Never have I ever had a look across a party that I still think about."
+    },
+    {
+      "id": "nigeria-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 10,
+      "text": "Never have I ever used 'I'll soon come' as a complete schedule."
+    },
+    {
+      "id": "nigeria-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 11,
+      "text": "Never have I ever taught someone abroad how to say a word from home, then corrected it twice."
+    },
+    {
+      "id": "nigeria-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 12,
+      "text": "Never have I ever pretended not to hear my name when it was said in the serious voice."
+    },
+    {
+      "id": "nigeria-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 13,
+      "text": "Never have I ever promised a short visit and stayed for every pot."
+    },
+    {
+      "id": "nigeria-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 14,
+      "text": "Never have I ever quoted a Nollywood line in a real argument."
+    },
+    {
+      "id": "nigeria-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "nigeria",
+      "n": 15,
+      "text": "Never have I ever kissed someone on a night that started with 'we're just showing face'."
+    }
+  ]
+}

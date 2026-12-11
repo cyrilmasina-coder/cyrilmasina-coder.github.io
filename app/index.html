@@ -13114,5 +13114,17 @@ if (typeof bootSos === 'function') bootSos();
 <script src="./av-welcome.js" defer></script>
 <script src="./av-calls.js" defer></script>
 <script src="./av-v12.js" defer></script>
+<script src="./av-v13-core.js" defer></script>
+<script src="./av-v13-edit.js" defer></script>
+<script src="./av-v13-social.js" defer></script>
+<script src="./av-v13-hub.js" defer></script>
+<script>
+/* ?camera=1 opens the in-app camera/story flow once the app is ready */
+(function(){ if(!/[?&]camera=1/.test(location.search)) return; var n=0;
+ var t=setInterval(function(){ n++; var A=window.AV13; var gate=document.getElementById('ageGate');
+  var gateOpen=gate && getComputedStyle(gate).display!=='none' && !gate.classList.contains('hidden');
+  if(A && A.openCamera && !gateOpen){ clearInterval(t); A.openCamera({mode:'story'}); }
+  if(n>600) clearInterval(t); },500); })();
+</script>
 </body>
 </html>

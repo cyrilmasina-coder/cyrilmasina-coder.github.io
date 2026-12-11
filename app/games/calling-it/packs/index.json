@@ -1,0 +1,394 @@
+{
+  "packs": [
+    {
+      "id": "bundle",
+      "sku": "pack_bundle",
+      "playSku": "pack_bundle",
+      "stripePriceId": null,
+      "title": "Night Out + Spicy 18+",
+      "kind": "bundle",
+      "includes": [
+        "nightout",
+        "nhiespicy"
+      ],
+      "blurb": "Both paid extras together: Night Out and the Never Have I Ever Spicy 18+ round.",
+      "price": {
+        "gbp": 4,
+        "zar": 79,
+        "label": "£4.00 (R79)"
+      },
+      "compareAt": {
+        "gbp": 5.98,
+        "zar": 118,
+        "label": "£5.98"
+      },
+      "save": {
+        "gbp": 1.98,
+        "zar": 39,
+        "label": "Save £1.98 against £5.98"
+      },
+      "status": "coming_soon",
+      "file": null,
+      "previewIds": [
+        "mz-t01",
+        "nhie21",
+        "nhie56"
+      ],
+      "counts": {
+        "truths": 30,
+        "dares": 20,
+        "kissandtell": 10,
+        "statements": 48
+      },
+      "group": "featured"
+    },
+    {
+      "id": "nightout",
+      "sku": "pack_night_out",
+      "playSku": "pack_night_out",
+      "stripePriceId": null,
+      "title": "Night Out",
+      "aliases": [
+        "mzansi"
+      ],
+      "blurb": "Braais, shisanyama, amapiano and the Uber home. A premium pack with South African flavour — truths, dares and Kiss and Tell questions for an 18+ table.",
+      "price": {
+        "gbp": 2.99,
+        "zar": 59,
+        "label": "£2.99 (R59)"
+      },
+      "status": "coming_soon",
+      "file": "packs/night_out.json",
+      "previewIds": [
+        "mz-t01",
+        "mz-k01",
+        "mz-d01"
+      ],
+      "counts": {
+        "truths": 30,
+        "dares": 20,
+        "kissandtell": 10
+      },
+      "group": "featured"
+    },
+    {
+      "id": "nhiespicy",
+      "sku": "pack_nhie_spicy",
+      "playSku": "pack_nhie_spicy",
+      "stripePriceId": null,
+      "title": "Spicy 18+",
+      "blurb": "The paid Never Have I Ever round. Scandalous, taboo-ish confessions — cheating, exes, friends’ partners, risky hookups and secrets. Adult, not explicit.",
+      "price": {
+        "gbp": 2.99,
+        "zar": 59,
+        "label": "£2.99 (R59)"
+      },
+      "status": "coming_soon",
+      "file": "packs/nhie_spicy.json",
+      "previewIds": [
+        "nhie21",
+        "nhie56",
+        "nhie65"
+      ],
+      "counts": {
+        "statements": 48
+      },
+      "group": "featured"
+    },
+    {
+      "id": "girlstrip",
+      "sku": "pack_girlstrip",
+      "playSku": "pack_girlstrip",
+      "stripePriceId": null,
+      "title": "Girls' Trip",
+      "blurb": "The group chat, the getting-ready playlist, the one who's late, the one who booked it. Friendship, secrets and 18+ cheek — at the table, with consent, and no one left out.",
+      "flag": "",
+      "group": "nights",
+      "country": null,
+      "aliases": [],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/girlstrip.json",
+      "previewIds": [
+        "girlstrip-t01",
+        "girlstrip-t10",
+        "girlstrip-n05"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    },
+    {
+      "id": "boysnight",
+      "sku": "pack_boysnight",
+      "playSku": "pack_boysnight",
+      "stripePriceId": null,
+      "title": "Boys' Night",
+      "blurb": "The crew, the banter, the playlist, the one who never rushes, the one who gets the food in. Friendship and 18+ cheek — loyal, not nasty, and no one made small.",
+      "flag": "",
+      "group": "nights",
+      "country": null,
+      "aliases": [],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/boysnight.json",
+      "previewIds": [
+        "boysnight-t01",
+        "boysnight-t14",
+        "boysnight-n04"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    },
+    {
+      "id": "football",
+      "sku": "pack_football",
+      "playSku": "pack_football",
+      "stripePriceId": null,
+      "title": "Football",
+      "blurb": "Fan banter, not insults. PSL, EPL and AFCON energy: derbies, jerseys, watch parties, and the friend who 'just knows'. Keep it fun, keep it kind, keep it 18+ cheeky where it fits.",
+      "flag": "",
+      "group": "nights",
+      "country": null,
+      "aliases": [],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/football.json",
+      "previewIds": [
+        "football-t02",
+        "football-t07",
+        "football-n01"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    },
+    {
+      "id": "goduka",
+      "sku": "pack_goduka",
+      "playSku": "pack_goduka",
+      "stripePriceId": null,
+      "title": "Goduka",
+      "blurb": "December, the long road home, taxis and family rooms, umgidi, festive plates and the hug at the door. For anyone who knows what it means to go home for the holidays.",
+      "flag": "🇿🇦",
+      "group": "nights",
+      "country": "za",
+      "aliases": [],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/goduka.json",
+      "previewIds": [
+        "goduka-t01",
+        "goduka-t02",
+        "goduka-n02"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    },
+    {
+      "id": "allafrica",
+      "sku": "pack_all_africa",
+      "playSku": "pack_all_africa",
+      "stripePriceId": null,
+      "title": "All Africa",
+      "kind": "pass",
+      "group": "pass",
+      "includes": [
+        "southafrica",
+        "zimbabwe",
+        "nigeria",
+        "ghana",
+        "rwanda"
+      ],
+      "blurb": "A one-off pass for all five country decks: South Africa, Zimbabwe, Nigeria, Ghana and Rwanda.",
+      "price": {
+        "gbp": 4.99,
+        "zar": 99,
+        "label": "£4.99 (R99)"
+      },
+      "status": "coming_soon",
+      "file": null,
+      "previewIds": [
+        "southafrica-t02",
+        "nigeria-t02",
+        "ghana-t01"
+      ],
+      "counts": {
+        "statements": 250
+      }
+    },
+    {
+      "id": "southafrica",
+      "sku": "pack_southafrica",
+      "playSku": "pack_southafrica",
+      "stripePriceId": null,
+      "title": "South Africa",
+      "blurb": "Home, pride and a little cheek. Amapiano, taxis, family pots, school days and the sayings you still hear in your own voice. For the table at home, and the one abroad that misses it.",
+      "flag": "🇿🇦",
+      "group": "country",
+      "country": "za",
+      "aliases": [
+        "za"
+      ],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/southafrica.json",
+      "previewIds": [
+        "southafrica-t02",
+        "southafrica-t08",
+        "southafrica-n10"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    },
+    {
+      "id": "zimbabwe",
+      "sku": "pack_zimbabwe",
+      "playSku": "pack_zimbabwe",
+      "stripePriceId": null,
+      "title": "Zimbabwe",
+      "blurb": "Sadza, song, school days, kombis and the jokes only home understands. For anyone who lights up when they talk about Zimbabwe — in Harare, Bulawayo, or far from both.",
+      "flag": "🇿🇼",
+      "group": "country",
+      "country": "zw",
+      "aliases": [],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/zimbabwe.json",
+      "previewIds": [
+        "zimbabwe-t01",
+        "zimbabwe-t07",
+        "zimbabwe-n03"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    },
+    {
+      "id": "nigeria",
+      "sku": "pack_nigeria",
+      "playSku": "pack_nigeria",
+      "stripePriceId": null,
+      "title": "Nigeria",
+      "blurb": "Afrobeats, owambe energy, jollof debates, Nollywood, mama's pot and 'how far'. Pride for the table at home, and a soft place to land if you're abroad.",
+      "flag": "🇳🇬",
+      "group": "country",
+      "country": "ng",
+      "aliases": [],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/nigeria.json",
+      "previewIds": [
+        "nigeria-t02",
+        "nigeria-t04",
+        "nigeria-n01"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    },
+    {
+      "id": "ghana",
+      "sku": "pack_ghana",
+      "playSku": "pack_ghana",
+      "stripePriceId": null,
+      "title": "Ghana",
+      "blurb": "Waakye, highlife, trotro timing, Sunday rice, chale and the pride you carry quietly. For Accra, Kumasi, the Cape, and anyone missing home from far away.",
+      "flag": "🇬🇭",
+      "group": "country",
+      "country": "gh",
+      "aliases": [],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/ghana.json",
+      "previewIds": [
+        "ghana-t01",
+        "ghana-t02",
+        "ghana-n01"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    },
+    {
+      "id": "rwanda",
+      "sku": "pack_rwanda",
+      "playSku": "pack_rwanda",
+      "stripePriceId": null,
+      "title": "Rwanda",
+      "blurb": "Kigali hills, brochettes, Kinyarwanda warmth, umuganura, song and family pride. Everyday joy and identity — for people at home, and people who miss the light in the evening.",
+      "flag": "🇷🇼",
+      "group": "country",
+      "country": "rw",
+      "aliases": [],
+      "price": {
+        "gbp": 1.49,
+        "zar": 29,
+        "label": "£1.49 (R29)"
+      },
+      "status": "coming_soon",
+      "file": "packs/rwanda.json",
+      "previewIds": [
+        "rwanda-t01",
+        "rwanda-t07",
+        "rwanda-n05"
+      ],
+      "counts": {
+        "truths": 20,
+        "dares": 15,
+        "never": 15
+      }
+    }
+  ]
+}

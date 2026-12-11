@@ -1,0 +1,448 @@
+{
+  "id": "boysnight",
+  "sku": "pack_boysnight",
+  "playSku": "pack_boysnight",
+  "stripePriceId": null,
+  "title": "Boys' Night",
+  "blurb": "The crew, the banter, the playlist, the one who never rushes, the one who gets the food in. Friendship and 18+ cheek — loyal, not nasty, and no one made small.",
+  "flag": "",
+  "group": "nights",
+  "country": null,
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "boysnight-t01",
+    "boysnight-t14",
+    "boysnight-n04"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "boysnight-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's your job in the crew: the organiser, the DJ, the cook, the driver-for-the-sober-plan, or the one who starts the story?"
+    },
+    {
+      "id": "boysnight-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's a night with your people that you still talk about like it was last week?"
+    },
+    {
+      "id": "boysnight-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Have you ever given a friend advice about dating that you were not using yourself?"
+    },
+    {
+      "id": "boysnight-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's the most loyal thing you've done for a friend, without making a speech about it?"
+    },
+    {
+      "id": "boysnight-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's your honest food order when the night is going long?"
+    },
+    {
+      "id": "boysnight-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Have you ever had a quiet conversation after all the noise that mattered more than the noise?"
+    },
+    {
+      "id": "boysnight-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's a playlist or song that means 'the boys are here'?"
+    },
+    {
+      "id": "boysnight-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Have you ever been late because you were still 'on the way' in spirit only?"
+    },
+    {
+      "id": "boysnight-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's a compliment from a friend you didn't expect, and still remember?"
+    },
+    {
+      "id": "boysnight-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Have you ever had a look, a dance or a late-night confession you only told the crew later?"
+    },
+    {
+      "id": "boysnight-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's a game, match or braai rule you will not let slide?"
+    },
+    {
+      "id": "boysnight-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Have you ever checked on a friend when the joke had already moved on?"
+    },
+    {
+      "id": "boysnight-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's a style or grooming ritual you pretend you don't care about, but do?"
+    },
+    {
+      "id": "boysnight-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Have you ever been the one who got everyone home safely, and were you thanked?"
+    },
+    {
+      "id": "boysnight-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's the kindest roast you've ever received that was actually love?"
+    },
+    {
+      "id": "boysnight-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Tell a proud, small story of a time the crew showed up for someone."
+    },
+    {
+      "id": "boysnight-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Have you ever stayed for 'one last one' because you didn't want the night with your people to end?"
+    },
+    {
+      "id": "boysnight-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's a boundary you've learned to keep with friends, and did it help?"
+    },
+    {
+      "id": "boysnight-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Have you ever told a friend you were proud of them, out loud?"
+    },
+    {
+      "id": "boysnight-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "What's a morning-after food plan you stand by?"
+    }
+  ],
+  "dares": [
+    {
+      "id": "boysnight-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Give each player a short, genuine compliment — no backhanded ones."
+    },
+    {
+      "id": "boysnight-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Show your 'I'm downstairs' face, then your 'I have not left the house' face."
+    },
+    {
+      "id": "boysnight-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Hum a song the crew would recognise and let the table guess it."
+    },
+    {
+      "id": "boysnight-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Describe your perfect late-night plate in one shameless sentence."
+    },
+    {
+      "id": "boysnight-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Toast the table like this is the first cold drink of the night."
+    },
+    {
+      "id": "boysnight-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Let the table assign you a crew job for this round. You may veto one."
+    },
+    {
+      "id": "boysnight-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Teach two dance steps you would actually do if the right song played."
+    },
+    {
+      "id": "boysnight-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Tell Player 2 one way they make a night better, kindly and specifically."
+    },
+    {
+      "id": "boysnight-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Do a ten-second recap of a classic night, like a sports commentator, without naming anyone who isn't here."
+    },
+    {
+      "id": "boysnight-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Share one rule you want this table to keep tonight."
+    },
+    {
+      "id": "boysnight-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Offer a toast to 'the friend who answers the phone'."
+    },
+    {
+      "id": "boysnight-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Name three things you would bring to a braai or a night besides yourself."
+    },
+    {
+      "id": "boysnight-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Strike your confident walk to the table, then your 'I forgot why I stood up' walk."
+    },
+    {
+      "id": "boysnight-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Say one proud thing about a friend in this room, without embarrassing them."
+    },
+    {
+      "id": "boysnight-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "boysnight",
+      "text": "Point to the player who would get everyone home, and say why, kindly."
+    }
+  ],
+  "never": [
+    {
+      "id": "boysnight-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 1,
+      "text": "Never have I ever said I was on the way when I had not left."
+    },
+    {
+      "id": "boysnight-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 2,
+      "text": "Never have I ever stayed for one last song or one last plate because of the crew."
+    },
+    {
+      "id": "boysnight-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 3,
+      "text": "Never have I ever given dating advice I was not taking."
+    },
+    {
+      "id": "boysnight-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 4,
+      "text": "Never have I ever had a late-night talk that was more important than the jokes."
+    },
+    {
+      "id": "boysnight-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 5,
+      "text": "Never have I ever checked on a friend after everyone else had moved on."
+    },
+    {
+      "id": "boysnight-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 6,
+      "text": "Never have I ever pretended I didn't care about my outfit, then changed it anyway."
+    },
+    {
+      "id": "boysnight-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 7,
+      "text": "Never have I ever told a friend I was proud of them."
+    },
+    {
+      "id": "boysnight-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 8,
+      "text": "Never have I ever danced more seriously than I admitted afterwards."
+    },
+    {
+      "id": "boysnight-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 9,
+      "text": "Never have I ever had a look on a night out that I still think about."
+    },
+    {
+      "id": "boysnight-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 10,
+      "text": "Never have I ever been the one who made sure people got home."
+    },
+    {
+      "id": "boysnight-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 11,
+      "text": "Never have I ever kissed someone on a night I had called 'just a boys' thing'."
+    },
+    {
+      "id": "boysnight-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 12,
+      "text": "Never have I ever started a story I had promised I wouldn't tell, then stopped myself."
+    },
+    {
+      "id": "boysnight-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 13,
+      "text": "Never have I ever claimed I would only stay an hour."
+    },
+    {
+      "id": "boysnight-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 14,
+      "text": "Never have I ever felt better after telling the crew the truth."
+    },
+    {
+      "id": "boysnight-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "boysnight",
+      "n": 15,
+      "text": "Never have I ever planned the next night before this one had ended."
+    }
+  ]
+}

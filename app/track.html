@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Afro Vibe SOS — live location</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin: 0; height: 100%; } body { display: flex; flex-direction: column; background: #0c0c0f; color: #f4efe6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 14px 16px 10px; background: #15151a; border-bottom: 2px solid #DE3831; }
+  h1 { margin: 0; font-size: 20px; color: #ff6b63; letter-spacing: .5px; }
+  #status { margin: 6px 0 0; font-size: 15px; line-height: 1.4; }
+  #status.safe { color: #3ddc84; }
+  #map { flex: 1; min-height: 200px; }
+  footer { padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: #15151a; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  footer a { display: block; text-align: center; padding: 12px 8px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; }
+  .call { background: #DE3831; color: #fff; }
+  .maps { background: #FFB612; color: #111; }
+  .note { grid-column: 1 / -1; font-size: 12px; color: #b9b2a6; margin: 0; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SOS · live location</h1>
+  <p id="status">Loading…</p>
+</header>
+<div id="map"></div>
+<footer>
+  <a class="call" href="tel:10111">Call 10111 (SAPS)</a>
+  <a class="maps" id="mapsLink" href="#" target="_blank" rel="noopener">Open in Maps</a>
+  <a class="call" href="tel:0800428428" style="grid-column:1/-1;background:#7a1d18">GBV Command Centre 0800 428 428</a>
+  <p class="note">Shared by an Afro Vibe user. Afro Vibe does not contact police for you — call for help if you think they are in danger.</p>
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function () {
+  var URL_BASE = 'https://mhxcmqoodivxlzycmkbm.supabase.co/rest/v1/rpc/sos_view';
+  var ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1oeGNtcW9vZGl2eGx6eWNta2JtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU3ODk5NjUsImV4cCI6MjExMTM2NTk2NX0.bX4HtKNJ057ekSvOhPzSZhpJ576UkJ1ZYyHWLooI4_I';
+  var token = new URLSearchParams(location.search).get('t') || (location.hash.match(/t=([A-Za-z0-9]+)/) || [])[1] || '';
+  var statusEl = document.getElementById('status');
+  var mapsLink = document.getElementById('mapsLink');
+  var map = null, marker = null, circle = null, line = null, first = true;
+  function ago(iso) {
+    if (!iso) return 'unknown';
+    var s = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 1000));
+    if (s < 60) return s + ' s ago';
+    if (s < 3600) return Math.round(s / 60) + ' min ago';
+    return Math.round(s / 3600) + ' h ago';
+  }
+  function setStatus(t, cls) { statusEl.textContent = t; statusEl.className = cls || ''; }
+  function ensureMap(lat, lon) {
+    if (map || !window.L) return;
+    map = L.map('map', { zoomControl: true }).setView([lat, lon], 16);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap' }).addTo(map);
+  }
+  function draw(d) {
+    if (d.lat == null || d.lon == null) return;
+    mapsLink.href = 'https://maps.google.com/?q=' + d.lat + ',' + d.lon;
+    ensureMap(d.lat, d.lon);
+    if (!map) return;
+    var ll = [d.lat, d.lon];
+    if (!marker) marker = L.circleMarker(ll, { radius: 9, color: '#fff', weight: 3, fillColor: '#DE3831', fillOpacity: 1 }).addTo(map);
+    else marker.setLatLng(ll);
+    if (d.accuracy) { if (!circle) circle = L.circle(ll, { radius: d.accuracy, color: '#DE3831', weight: 1, fillOpacity: .12 }).addTo(map); else { circle.setLatLng(ll); circle.setRadius(d.accuracy); } }
+    var pts = (d.trail || []).map(function (p) { return [p.lat, p.lon]; });
+    if (pts.length > 1) { if (!line) line = L.polyline(pts, { color: '#FFB612', weight: 3, opacity: .8 }).addTo(map); else line.setLatLngs(pts); }
+    if (first) { map.setView(ll, 16); first = false; } else if (!map.getBounds().contains(ll)) map.panTo(ll);
+  }
+  function poll() {
+    if (!/^[A-Za-z0-9]{32,80}$/.test(token)) { setStatus('This SOS link is not valid.'); return; }
+    fetch(URL_BASE, { method: 'POST', headers: { apikey: ANON, Authorization: 'Bearer ' + ANON, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_token: token }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.found) { setStatus('This SOS link has expired or does not exist.'); return; }
+        if (d.status === 'safe') setStatus('They marked themselves SAFE ' + ago(d.ended_at) + '. Last location below.', 'safe');
+        else if (d.status === 'ended' || d.status === 'expired') setStatus('Live sharing has stopped. Last update ' + ago(d.last_at) + '.');
+        else if (d.lat == null) setStatus('SOS started ' + ago(d.started_at) + '. Waiting for the first location…');
+        else setStatus('SOS ACTIVE · updated ' + ago(d.last_at) + (d.accuracy ? ' · ±' + Math.round(d.accuracy) + ' m' : '') + '. Refreshing every 10 s.');
+        draw(d);
+        if (d.status === 'active') setTimeout(poll, 10000);
+      })
+      .catch(function () { setStatus('Could not load — check your connection. Retrying…'); setTimeout(poll, 15000); });
+  }
+  poll();
+})();
+</script>
+</body>
+</html>

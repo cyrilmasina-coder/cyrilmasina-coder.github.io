@@ -1,0 +1,448 @@
+{
+  "id": "zimbabwe",
+  "sku": "pack_zimbabwe",
+  "playSku": "pack_zimbabwe",
+  "stripePriceId": null,
+  "title": "Zimbabwe",
+  "blurb": "Sadza, song, school days, kombis and the jokes only home understands. For anyone who lights up when they talk about Zimbabwe — in Harare, Bulawayo, or far from both.",
+  "flag": "🇿🇼",
+  "group": "country",
+  "country": "zw",
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "zimbabwe-t01",
+    "zimbabwe-t07",
+    "zimbabwe-n03"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "zimbabwe-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's the plate from home you dream about when you're tired of everything else?"
+    },
+    {
+      "id": "zimbabwe-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Which song — Tuku, Urban Grooves, dancehall or something sung at home — still softens you?"
+    },
+    {
+      "id": "zimbabwe-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's a school memory, from the classroom or the corridor, that you still tell?"
+    },
+    {
+      "id": "zimbabwe-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Which Mazoe, Lobels or kitchen smell would make you close your eyes in a foreign supermarket?"
+    },
+    {
+      "id": "zimbabwe-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Harare, Bulawayo, Mutare, Gweru or the village — which place holds the most of you, and why?"
+    },
+    {
+      "id": "zimbabwe-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's a saying from a parent, tete or sekuru that you still quote?"
+    },
+    {
+      "id": "zimbabwe-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Have you ever tried to explain 'just now' or 'now now' and watched the timing get lost in translation?"
+    },
+    {
+      "id": "zimbabwe-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's a Studio 23, soapie or radio memory that still feels like after-school?"
+    },
+    {
+      "id": "zimbabwe-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's your honest kombi or long-ride story that you're willing to tell this table?"
+    },
+    {
+      "id": "zimbabwe-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Have you ever packed maputi, a spice or a bottle of something in your bag because it tasted like home?"
+    },
+    {
+      "id": "zimbabwe-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's a Christmas, wedding or family weekend ritual you miss if you're away?"
+    },
+    {
+      "id": "zimbabwe-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Which artist made you proud to say the music was ours?"
+    },
+    {
+      "id": "zimbabwe-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's a nickname or family title you only hear when you're back?"
+    },
+    {
+      "id": "zimbabwe-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Have you ever had a look, a dance or a late conversation at a gochi or a wedding that stayed with you?"
+    },
+    {
+      "id": "zimbabwe-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's the first thing you want when you land, besides a hug?"
+    },
+    {
+      "id": "zimbabwe-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Tell a small, proud story of a time someone from home showed up for you."
+    },
+    {
+      "id": "zimbabwe-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's a school-uniform or A-level memory that still makes you sit up straighter?"
+    },
+    {
+      "id": "zimbabwe-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Have you ever pretended you were 'on the way' when you were still finishing the story in the kitchen?"
+    },
+    {
+      "id": "zimbabwe-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Which aroma — sadza, rain, a coal stove, perfume at church — takes you home fastest?"
+    },
+    {
+      "id": "zimbabwe-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "What's a respectful greeting you were taught, and do you still offer it?"
+    }
+  ],
+  "dares": [
+    {
+      "id": "zimbabwe-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Hum a line from a song from home and let the table guess it."
+    },
+    {
+      "id": "zimbabwe-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Describe your perfect sadza plate, slowly, in one shameless sentence."
+    },
+    {
+      "id": "zimbabwe-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Greet Player 2 the way you were taught to greet an elder. Keep it respectful."
+    },
+    {
+      "id": "zimbabwe-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Give the table your best 'ah shamwari' or warm hello, then mean it."
+    },
+    {
+      "id": "zimbabwe-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Teach two dance steps you would actually do at a wedding or a gochi."
+    },
+    {
+      "id": "zimbabwe-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Say a proverb or saying from home, then give the table the short translation."
+    },
+    {
+      "id": "zimbabwe-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Sell your favourite city or hometown to the table in fifteen seconds, with pride."
+    },
+    {
+      "id": "zimbabwe-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Do your 'I'm on the way' voice note, out loud, when you are clearly not on the way."
+    },
+    {
+      "id": "zimbabwe-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Name three things from a Zimbabwean kitchen that you would fight to keep in the house."
+    },
+    {
+      "id": "zimbabwe-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Mimic, kindly, the way a parent called you when supper was ready."
+    },
+    {
+      "id": "zimbabwe-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Toast 'to home' in one sentence that could make someone abroad feel seen."
+    },
+    {
+      "id": "zimbabwe-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Show the face you make when someone abroad mispronounces a name or a place you love — then say it correctly."
+    },
+    {
+      "id": "zimbabwe-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Let the table give you a family-style nickname for this round. You may veto one."
+    },
+    {
+      "id": "zimbabwe-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Point to the player who would last longest in a kitchen helping with a big pot, and say why, kindly."
+    },
+    {
+      "id": "zimbabwe-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "zimbabwe",
+      "text": "Offer a one-line compliment in the warmest voice you use when you're home."
+    }
+  ],
+  "never": [
+    {
+      "id": "zimbabwe-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 1,
+      "text": "Never have I ever said I was on the way when I was still sitting down."
+    },
+    {
+      "id": "zimbabwe-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 2,
+      "text": "Never have I ever argued about the right way to eat or serve sadza."
+    },
+    {
+      "id": "zimbabwe-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 3,
+      "text": "Never have I ever cried because a song from home came on at the wrong time in a foreign place."
+    },
+    {
+      "id": "zimbabwe-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 4,
+      "text": "Never have I ever gone back for more nyama and called it a small plate."
+    },
+    {
+      "id": "zimbabwe-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 5,
+      "text": "Never have I ever missed a kombi because I was still saying goodbye."
+    },
+    {
+      "id": "zimbabwe-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 6,
+      "text": "Never have I ever packed a taste of home in my bag like it was valuable cargo."
+    },
+    {
+      "id": "zimbabwe-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 7,
+      "text": "Never have I ever felt taller hearing our music in a room that didn't expect it."
+    },
+    {
+      "id": "zimbabwe-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 8,
+      "text": "Never have I ever stayed on a call with family longer than I planned because I wasn't ready to hang up."
+    },
+    {
+      "id": "zimbabwe-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 9,
+      "text": "Never have I ever had a wedding-weekend or gochi look that I still think about."
+    },
+    {
+      "id": "zimbabwe-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 10,
+      "text": "Never have I ever corrected someone's pronunciation of a Zimbabwean name, gently, and then again."
+    },
+    {
+      "id": "zimbabwe-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 11,
+      "text": "Never have I ever promised a short visit home and stayed much longer."
+    },
+    {
+      "id": "zimbabwe-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 12,
+      "text": "Never have I ever used 'just now' as a complete plan."
+    },
+    {
+      "id": "zimbabwe-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 13,
+      "text": "Never have I ever taught someone how to make tea or a pot 'the way we do it'."
+    },
+    {
+      "id": "zimbabwe-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 14,
+      "text": "Never have I ever danced like I was not in a new country."
+    },
+    {
+      "id": "zimbabwe-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "zimbabwe",
+      "n": 15,
+      "text": "Never have I ever kissed someone on a night that started as 'we're only greeting people'."
+    }
+  ]
+}

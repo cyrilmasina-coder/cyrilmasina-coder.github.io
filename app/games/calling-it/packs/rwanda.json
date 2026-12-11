@@ -1,0 +1,448 @@
+{
+  "id": "rwanda",
+  "sku": "pack_rwanda",
+  "playSku": "pack_rwanda",
+  "stripePriceId": null,
+  "title": "Rwanda",
+  "blurb": "Kigali hills, brochettes, Kinyarwanda warmth, umuganura, song and family pride. Everyday joy and identity — for people at home, and people who miss the light in the evening.",
+  "flag": "🇷🇼",
+  "group": "country",
+  "country": "rw",
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "rwanda-t01",
+    "rwanda-t07",
+    "rwanda-n05"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "rwanda-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's the plate from home you think about when you're tired of other kitchens?"
+    },
+    {
+      "id": "rwanda-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Which Rwandan song — gospel, pop, or something sung at a wedding — still softens you?"
+    },
+    {
+      "id": "rwanda-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's a school memory you can still see: the yard, the exam, the walk home?"
+    },
+    {
+      "id": "rwanda-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Brochettes, isombe, ugali, mizuzu or ikivuguto — what's your comfort order, and why?"
+    },
+    {
+      "id": "rwanda-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Kigali, the lake, a hometown hill or a particular street — which place holds you, and why?"
+    },
+    {
+      "id": "rwanda-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's a Kinyarwanda saying or parent-line you still carry?"
+    },
+    {
+      "id": "rwanda-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Have you ever taught someone to say muraho or bite, and felt proud when they tried?"
+    },
+    {
+      "id": "rwanda-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's an umuganura, wedding or family-weekend ritual you love?"
+    },
+    {
+      "id": "rwanda-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's a moto, bus or evening-in-Kigali story you're willing to tell this table?"
+    },
+    {
+      "id": "rwanda-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Have you ever missed the hills, the clean streets, or the way evening light sits on the city?"
+    },
+    {
+      "id": "rwanda-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Which artist or choir made you proud to say this music is ours?"
+    },
+    {
+      "id": "rwanda-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's a nickname or family name you only hear when you're back?"
+    },
+    {
+      "id": "rwanda-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Have you ever packed akabanga, tea or a snack because you wanted a taste of home close by?"
+    },
+    {
+      "id": "rwanda-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's a respectful greeting you were taught, and do you still offer it first?"
+    },
+    {
+      "id": "rwanda-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Have you ever had a look, a dance or a long talk at a wedding that stayed with you?"
+    },
+    {
+      "id": "rwanda-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Tell a small, proud story of a time being Rwandan felt like a quiet strength in the room."
+    },
+    {
+      "id": "rwanda-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's the first thing you want when you land, besides family?"
+    },
+    {
+      "id": "rwanda-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Which aroma — brochettes, ikawa, rain on a hill, perfume at a ceremony — takes you home?"
+    },
+    {
+      "id": "rwanda-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "What's a Sunday or community-day memory that still feels like belonging?"
+    },
+    {
+      "id": "rwanda-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Have you ever stayed on a call with home longer than you planned because you weren't ready to let go?"
+    }
+  ],
+  "dares": [
+    {
+      "id": "rwanda-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Hum a line from a song from home and let the table guess it."
+    },
+    {
+      "id": "rwanda-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Describe your perfect brochette or home plate in one shameless sentence."
+    },
+    {
+      "id": "rwanda-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Greet Player 2 with a proper muraho or a respectful hello, the way you were taught."
+    },
+    {
+      "id": "rwanda-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Teach two dance steps you would actually do at a wedding or a celebration."
+    },
+    {
+      "id": "rwanda-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Say a Kinyarwanda word or proverb you love, then give the table the meaning."
+    },
+    {
+      "id": "rwanda-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Sell your favourite place in Rwanda to the table in fifteen seconds, with pride."
+    },
+    {
+      "id": "rwanda-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Offer the table a warm 'amakuru' or check-in, and wait for a real answer."
+    },
+    {
+      "id": "rwanda-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Name three tastes from home you would put in a care package."
+    },
+    {
+      "id": "rwanda-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Kindly mimic the way a parent called you when they wanted you to come inside."
+    },
+    {
+      "id": "rwanda-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Toast the table in one sentence that could make someone abroad feel close to Kigali."
+    },
+    {
+      "id": "rwanda-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Show the face you make when someone pronounces a name wrong — then say it correctly, gently."
+    },
+    {
+      "id": "rwanda-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Let the table give you a warm nickname for this round. You may veto one."
+    },
+    {
+      "id": "rwanda-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Point to the player who would be the best guest at a family lunch, and say why, kindly."
+    },
+    {
+      "id": "rwanda-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Give a genuine compliment in the most graceful way you would at home."
+    },
+    {
+      "id": "rwanda-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "rwanda",
+      "text": "Describe the evening light in a place you love, in two sentences, no rush."
+    }
+  ],
+  "never": [
+    {
+      "id": "rwanda-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 1,
+      "text": "Never have I ever said I was on the way when I was still finishing a story."
+    },
+    {
+      "id": "rwanda-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 2,
+      "text": "Never have I ever argued, with love, about the best brochettes in town."
+    },
+    {
+      "id": "rwanda-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 3,
+      "text": "Never have I ever cried because a song from home found me far away."
+    },
+    {
+      "id": "rwanda-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 4,
+      "text": "Never have I ever gone back for more and called it a small plate."
+    },
+    {
+      "id": "rwanda-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 5,
+      "text": "Never have I ever felt taller speaking Kinyarwanda in a room that didn't expect it."
+    },
+    {
+      "id": "rwanda-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 6,
+      "text": "Never have I ever packed a taste of home in my bag like it was valuable."
+    },
+    {
+      "id": "rwanda-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 7,
+      "text": "Never have I ever missed the hills more than I said out loud."
+    },
+    {
+      "id": "rwanda-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 8,
+      "text": "Never have I ever stayed at a wedding or celebration longer than I planned."
+    },
+    {
+      "id": "rwanda-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 9,
+      "text": "Never have I ever had a look at a party that I still think about."
+    },
+    {
+      "id": "rwanda-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 10,
+      "text": "Never have I ever taught someone muraho and then coached the pronunciation."
+    },
+    {
+      "id": "rwanda-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 11,
+      "text": "Never have I ever promised a short visit and stayed for every meal."
+    },
+    {
+      "id": "rwanda-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 12,
+      "text": "Never have I ever sat quiet on a call just to hear the background noise of home."
+    },
+    {
+      "id": "rwanda-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 13,
+      "text": "Never have I ever danced like I was not in a new country."
+    },
+    {
+      "id": "rwanda-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 14,
+      "text": "Never have I ever pretended not to hear my name when it was said the serious way."
+    },
+    {
+      "id": "rwanda-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "rwanda",
+      "n": 15,
+      "text": "Never have I ever kissed someone on a night that started as 'we're only greeting people'."
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "id": "ghana",
+  "sku": "pack_ghana",
+  "playSku": "pack_ghana",
+  "stripePriceId": null,
+  "title": "Ghana",
+  "blurb": "Waakye, highlife, trotro timing, Sunday rice, chale and the pride you carry quietly. For Accra, Kumasi, the Cape, and anyone missing home from far away.",
+  "flag": "🇬🇭",
+  "group": "country",
+  "country": "gh",
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "ghana-t01",
+    "ghana-t02",
+    "ghana-n01"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "ghana-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's the Ghanaian plate you would get off a bus for?"
+    },
+    {
+      "id": "ghana-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Which highlife, hiplife or afrobeats track still lifts your shoulders?"
+    },
+    {
+      "id": "ghana-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's a school-day memory — compound, classroom or canteen — that you still tell?"
+    },
+    {
+      "id": "ghana-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Waakye, jollof, banku, fufu or red red — what's your honest comfort order, and why?"
+    },
+    {
+      "id": "ghana-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Accra, Kumasi, Cape Coast, Tamale or home-home — which place feels like you, and why?"
+    },
+    {
+      "id": "ghana-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's a line from a parent or auntie that you can recite in their exact rhythm?"
+    },
+    {
+      "id": "ghana-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's a Kumawood, TV or radio memory that still feels like after-school?"
+    },
+    {
+      "id": "ghana-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Have you ever said 'I dey come' and taken your time with it?"
+    },
+    {
+      "id": "ghana-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's a trotro, taxi or long-road story you're willing to tell this table?"
+    },
+    {
+      "id": "ghana-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Have you ever packed shito, a spice or a snack because you didn't trust the kitchens abroad?"
+    },
+    {
+      "id": "ghana-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's a wedding, outdoor or Sunday-best memory you still smile at?"
+    },
+    {
+      "id": "ghana-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Which artist made you proud to say the music was Ghanaian?"
+    },
+    {
+      "id": "ghana-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's a nickname or family name you only hear when you're back?"
+    },
+    {
+      "id": "ghana-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Have you ever had a dance-floor moment, in Accra or abroad, that you still think about?"
+    },
+    {
+      "id": "ghana-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's the first thing you want when you land, besides a hug?"
+    },
+    {
+      "id": "ghana-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Tell a small, proud story of a time being Ghanaian felt like a gift in the room."
+    },
+    {
+      "id": "ghana-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's a respectful greeting you were taught, and do you still offer it?"
+    },
+    {
+      "id": "ghana-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Have you ever had to explain 'chale' or 'paa' and felt the joke slip away?"
+    },
+    {
+      "id": "ghana-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Which aroma — kelewele, stew, church perfume, rain — takes you home fastest?"
+    },
+    {
+      "id": "ghana-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "What's a Independence Day, festive or family weekend ritual you miss if you're away?"
+    }
+  ],
+  "dares": [
+    {
+      "id": "ghana-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Hum a highlife or azonto line and let the table guess it."
+    },
+    {
+      "id": "ghana-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Describe your perfect waakye or Sunday plate in one shameless sentence."
+    },
+    {
+      "id": "ghana-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Greet Player 2 properly, the way you were taught to greet someone with respect."
+    },
+    {
+      "id": "ghana-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Teach two dance steps you would actually do when the beat lands."
+    },
+    {
+      "id": "ghana-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Give the table a warm 'chale' or hello, then ask a real question."
+    },
+    {
+      "id": "ghana-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Say a proverb or parent-line from home, then give the short meaning."
+    },
+    {
+      "id": "ghana-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Sell your city or hometown to the table in fifteen seconds, with pride."
+    },
+    {
+      "id": "ghana-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Do your 'I dey come' voice, then admit how long it usually is."
+    },
+    {
+      "id": "ghana-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Name three Ghanaian kitchen or street-food staples you would not give up."
+    },
+    {
+      "id": "ghana-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Kindly mimic the way a parent called you when they wanted you now."
+    },
+    {
+      "id": "ghana-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Toast the table in one sentence that sounds like home."
+    },
+    {
+      "id": "ghana-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Show the face you make when the DJ finally plays the song you requested."
+    },
+    {
+      "id": "ghana-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Let the table give you a playful nickname for this round. You may veto one."
+    },
+    {
+      "id": "ghana-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Point to the player who would survive a trotro rush hour with the most charm, and say why, kindly."
+    },
+    {
+      "id": "ghana-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "ghana",
+      "text": "Offer a genuine compliment in the sweetest Ghanaian way you can."
+    }
+  ],
+  "never": [
+    {
+      "id": "ghana-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 1,
+      "text": "Never have I ever said 'I dey come' when I was still sitting down."
+    },
+    {
+      "id": "ghana-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 2,
+      "text": "Never have I ever argued, with love, about the right way to eat fufu or the best jollof."
+    },
+    {
+      "id": "ghana-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 3,
+      "text": "Never have I ever danced until my shirt asked for a break."
+    },
+    {
+      "id": "ghana-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 4,
+      "text": "Never have I ever cried because a highlife or gospel song found me far from home."
+    },
+    {
+      "id": "ghana-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 5,
+      "text": "Never have I ever gone back for more waakye or stew and called it a small addition."
+    },
+    {
+      "id": "ghana-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 6,
+      "text": "Never have I ever packed shito or a snack from home like it was essential cargo."
+    },
+    {
+      "id": "ghana-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 7,
+      "text": "Never have I ever felt taller when our music came on in a foreign room."
+    },
+    {
+      "id": "ghana-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 8,
+      "text": "Never have I ever stayed at an outdoor longer than the invitation suggested."
+    },
+    {
+      "id": "ghana-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 9,
+      "text": "Never have I ever had a look on a dance floor that I still think about."
+    },
+    {
+      "id": "ghana-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 10,
+      "text": "Never have I ever used 'soonest' as a complete timetable."
+    },
+    {
+      "id": "ghana-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 11,
+      "text": "Never have I ever taught someone how to say a word from home, then corrected the tone."
+    },
+    {
+      "id": "ghana-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 12,
+      "text": "Never have I ever pretended not to hear my name said the serious way."
+    },
+    {
+      "id": "ghana-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 13,
+      "text": "Never have I ever promised a short trip home and stayed for every meal."
+    },
+    {
+      "id": "ghana-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 14,
+      "text": "Never have I ever taken the long way home because the conversation was too good."
+    },
+    {
+      "id": "ghana-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "ghana",
+      "n": 15,
+      "text": "Never have I ever kissed someone on a night that started with 'we're only passing through'."
+    }
+  ]
+}

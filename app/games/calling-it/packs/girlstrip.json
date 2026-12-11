@@ -1,0 +1,448 @@
+{
+  "id": "girlstrip",
+  "sku": "pack_girlstrip",
+  "playSku": "pack_girlstrip",
+  "stripePriceId": null,
+  "title": "Girls' Trip",
+  "blurb": "The group chat, the getting-ready playlist, the one who's late, the one who booked it. Friendship, secrets and 18+ cheek — at the table, with consent, and no one left out.",
+  "flag": "",
+  "group": "nights",
+  "country": null,
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "girlstrip-t01",
+    "girlstrip-t10",
+    "girlstrip-n05"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "girlstrip-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's your job in the group: the booker, the DJ, the late one, the peacekeeper, or the one with snacks?"
+    },
+    {
+      "id": "girlstrip-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's a getting-ready ritual you swear by before a night out?"
+    },
+    {
+      "id": "girlstrip-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Have you ever had a trip or sleepover secret that stayed in the room, and should it stay there tonight?"
+    },
+    {
+      "id": "girlstrip-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's the most chaotic group-chat plan you've actually followed through on?"
+    },
+    {
+      "id": "girlstrip-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Who in a friendship group is allowed to tell you the truth, and have you ever needed it?"
+    },
+    {
+      "id": "girlstrip-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's a compliment from a friend that you still keep in your pocket?"
+    },
+    {
+      "id": "girlstrip-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Have you ever shared an outfit, a perfume or a playlist that felt like a love language?"
+    },
+    {
+      "id": "girlstrip-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's the most honest thing you've said to a friend after midnight?"
+    },
+    {
+      "id": "girlstrip-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Have you ever had a holiday or weekend crush you only told the group about later?"
+    },
+    {
+      "id": "girlstrip-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's your 'I'm five minutes away' story when you were still doing your lashes or your hair?"
+    },
+    {
+      "id": "girlstrip-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Have you ever protected a friend's secret even when it was heavy?"
+    },
+    {
+      "id": "girlstrip-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's a trip snack, song or inside joke that immediately means 'it's us'?"
+    },
+    {
+      "id": "girlstrip-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Have you ever given advice you were not following in your own life?"
+    },
+    {
+      "id": "girlstrip-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's a dance-floor moment with your friends that you still laugh about?"
+    },
+    {
+      "id": "girlstrip-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Have you ever had a slow look at someone on a trip that you still think about?"
+    },
+    {
+      "id": "girlstrip-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's the kindest thing a friend has done for you on a messy night?"
+    },
+    {
+      "id": "girlstrip-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Have you ever booked something brave — a trip, a table, a ticket — for the group first?"
+    },
+    {
+      "id": "girlstrip-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "What's a boundary you've learned to say out loud with friends?"
+    },
+    {
+      "id": "girlstrip-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Have you ever cried with friends in a way that actually made the night better?"
+    },
+    {
+      "id": "girlstrip-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Tell a proud, small story of a time your people showed up for you."
+    }
+  ],
+  "dares": [
+    {
+      "id": "girlstrip-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Give each player a kind, specific compliment as if you're in the group chat, out loud."
+    },
+    {
+      "id": "girlstrip-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Show your 'I'm almost ready' face, then your 'I have not started' face."
+    },
+    {
+      "id": "girlstrip-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Teach two dance steps from a song you would put on while getting ready."
+    },
+    {
+      "id": "girlstrip-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Describe your ideal first morning of a trip in one delicious sentence."
+    },
+    {
+      "id": "girlstrip-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Toast the table like this is the first night of the trip."
+    },
+    {
+      "id": "girlstrip-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Let the table assign you a trip job for this round: booker, DJ, snacks, or truth-teller. You may veto one."
+    },
+    {
+      "id": "girlstrip-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Hum a getting-ready song and let the table guess it."
+    },
+    {
+      "id": "girlstrip-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Tell Player 2, kindly, one thing they would be excellent at on a group trip."
+    },
+    {
+      "id": "girlstrip-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Do a fifteen-second 'we're leaving the house' countdown as if everyone is still in the bathroom."
+    },
+    {
+      "id": "girlstrip-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Share a one-line travel rule you actually live by."
+    },
+    {
+      "id": "girlstrip-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Offer a sincere toast to 'the friend who always checks in'."
+    },
+    {
+      "id": "girlstrip-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Strike your best group-photo pose for three seconds, then a ridiculous one."
+    },
+    {
+      "id": "girlstrip-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Name three things you would pack that are not clothes."
+    },
+    {
+      "id": "girlstrip-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Say a boundary, clearly and warmly, as a practice line the table can borrow."
+    },
+    {
+      "id": "girlstrip-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "girlstrip",
+      "text": "Point to the player who would keep the group laughing in a delay, and say why, kindly."
+    }
+  ],
+  "never": [
+    {
+      "id": "girlstrip-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 1,
+      "text": "Never have I ever said I was five minutes away when I was still getting ready."
+    },
+    {
+      "id": "girlstrip-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 2,
+      "text": "Never have I ever planned a trip in a group chat that went completely sideways, and still loved it."
+    },
+    {
+      "id": "girlstrip-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 3,
+      "text": "Never have I ever told a friend a secret I had not even told myself properly yet."
+    },
+    {
+      "id": "girlstrip-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 4,
+      "text": "Never have I ever borrowed something for a night out and hoped I wouldn't spill on it."
+    },
+    {
+      "id": "girlstrip-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 5,
+      "text": "Never have I ever had a holiday crush I only confessed to the group later."
+    },
+    {
+      "id": "girlstrip-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 6,
+      "text": "Never have I ever stayed up talking when we had an early plan."
+    },
+    {
+      "id": "girlstrip-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 7,
+      "text": "Never have I ever sent a 'this is the one' photo to the group and then not worn it."
+    },
+    {
+      "id": "girlstrip-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 8,
+      "text": "Never have I ever danced like the trip was a music video."
+    },
+    {
+      "id": "girlstrip-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 9,
+      "text": "Never have I ever protected a friend's dignity in a room that didn't deserve the story."
+    },
+    {
+      "id": "girlstrip-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 10,
+      "text": "Never have I ever cried on a trip and been glad I wasn't alone."
+    },
+    {
+      "id": "girlstrip-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 11,
+      "text": "Never have I ever kissed someone on a weekend I had promised would be 'just us'."
+    },
+    {
+      "id": "girlstrip-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 12,
+      "text": "Never have I ever given advice I was not taking."
+    },
+    {
+      "id": "girlstrip-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 13,
+      "text": "Never have I ever taken a group photo and immediately asked for another one."
+    },
+    {
+      "id": "girlstrip-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 14,
+      "text": "Never have I ever pretended I was fine so the night could keep going, then told the truth later."
+    },
+    {
+      "id": "girlstrip-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "girlstrip",
+      "n": 15,
+      "text": "Never have I ever booked the next trip before the current one had even ended."
+    }
+  ]
+}

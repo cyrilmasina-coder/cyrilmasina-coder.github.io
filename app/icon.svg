@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Afro Vibe">
+  <defs>
+    <linearGradient id="avring" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DE3831"/>
+      <stop offset=".46" stop-color="#FFB612"/>
+      <stop offset="1" stop-color="#007A4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="#0a0a0c"/>
+  <circle cx="32" cy="33" r="21.2" fill="none" stroke="url(#avring)" stroke-width="3.3"/>
+  <circle cx="32" cy="33" r="15.2" fill="none" stroke="url(#avring)" stroke-width="1.25" opacity=".65"/>
+  <path fill="#FFB612" d="M32 15.2 L45.2 49.2 H39.6 L36.55 40.7 H27.45 L24.4 49.2 H18.8 L32 15.2 Z M28.85 36.15 H35.15 L32 27.15 Z"/>
+  <circle cx="32" cy="12.2" r="1.7" fill="#FFB612"/>
+</svg>

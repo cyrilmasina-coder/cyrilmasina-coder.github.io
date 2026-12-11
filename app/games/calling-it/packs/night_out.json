@@ -1,0 +1,674 @@
+{
+  "id": "nightout",
+  "sku": "pack_night_out",
+  "playSku": "pack_night_out",
+  "stripePriceId": null,
+  "title": "Night Out",
+  "blurb": "Braais, shisanyama, amapiano and the Uber home. A premium pack with South African flavour — truths, dares and Kiss and Tell questions for an 18+ table.",
+  "price": {
+    "gbp": 2.99,
+    "zar": 59,
+    "label": "£2.99 (R59)"
+  },
+  "status": "coming_soon",
+  "version": "1.0",
+  "notes": "Adult 18+ only. Suggestive, not explicit. Consensual, table-safe dares. About the player themselves; do not name or expose anyone who is not playing. No real venue names, no minors, nothing illegal.",
+  "truths": [
+    {
+      "id": "mz-t01",
+      "type": "truth",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Have you ever said 'I'm coming now-now' when you were still getting dressed for the jol?",
+      "pack": "nightout",
+      "couples": false,
+      "preview": true
+    },
+    {
+      "id": "mz-t02",
+      "type": "truth",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "What's the most chaotic Uber home you've taken after a night out? Tell the story, not the names.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t03",
+      "type": "truth",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Have you ever promised a sharp exit, then stayed until the last amapiano track?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t04",
+      "type": "truth",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "What's your signature move at a shisanyama — and have you ever styled it as 'just a small plate'?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t05",
+      "type": "truth",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Have you ever missed a taxi at the rank because you were still saying goodbye? What happened next?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t06",
+      "type": "truth",
+      "mode": "warmup",
+      "tone": "flirty",
+      "text": "Joburg, Durban or Cape Town — which city's night has got you in the most beautiful trouble, and why?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t07",
+      "type": "truth",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Have you ever told someone 'sharp, I'll see you there' and then gone somewhere else entirely?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t08",
+      "type": "truth",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Have you ever rocked up to a braai empty-handed and tried to style it out? Be honest.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t09",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Have you ever shared an Uber home and spent the whole ride hoping they'd suggest one more stop?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t10",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "What's a look you gave someone across a club in Joburg, Durban or Cape Town that you still think about?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t11",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Have you ever kissed someone outside a venue, then acted like it didn't happen back at the table? No names if they're not here.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t12",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "What's the most daring place you've made out after a jol — the Uber, the braai, the walk to the taxi? Keep it non-graphic.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t13",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Have you ever stayed for 'one last song' because of one person on the dance floor?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t14",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "cheeky",
+      "text": "Have you ever used 'the Uber is here' as an excuse to leave with someone, or to leave someone?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t15",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "What's a shisanyama or braai conversation that got a lot more flirty than you planned?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t16",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Have you ever two-stepped into someone's space when the amapiano dropped, then bottled the next move?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t17",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Which city makes you the biggest flirt — Joburg, Durban or Cape Town — and what's the evidence?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t18",
+      "type": "truth",
+      "mode": "spicy",
+      "tone": "cheeky",
+      "text": "Have you ever gone back into the jol after you'd already said aweh and called a ride?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t19",
+      "type": "truth",
+      "mode": "nofilter",
+      "tone": "cheeky",
+      "text": "What's a secret from a Joburg, Durban or Cape Town night this table has never heard — about you, not anyone else?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t20",
+      "type": "truth",
+      "mode": "nofilter",
+      "tone": "flirty",
+      "text": "Have you ever hooked up after a jol and then seen that person at a braai like nothing happened? No names if they're not here.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t21",
+      "type": "truth",
+      "mode": "nofilter",
+      "tone": "kinky",
+      "text": "What's a rule you keep breaking when the amapiano is too good and the night is too long?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t22",
+      "type": "truth",
+      "mode": "nofilter",
+      "tone": "flirty",
+      "text": "Have you ever said 'we're just catching an Uber' when you both knew it wasn't just an Uber?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t23",
+      "type": "truth",
+      "mode": "nofilter",
+      "tone": "cheeky",
+      "text": "What's the most 'yoh' thing you've done on a night out that you'd still only admit after a drink?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t24",
+      "type": "truth",
+      "mode": "nofilter",
+      "tone": "kinky",
+      "text": "Have you ever kept an amapiano track or a slow jam because it still belongs to someone you don't talk to?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-t25",
+      "type": "truth",
+      "mode": "couples",
+      "tone": "flirty",
+      "text": "Between the two of you, who lasts longer on the floor when the amapiano hits — and is that the truth?",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "Between the two of you, who lasts longer on the floor when the amapiano hits — and is that the truth?"
+    },
+    {
+      "id": "mz-t26",
+      "type": "truth",
+      "mode": "couples",
+      "tone": "cheeky",
+      "text": "Which of you has the more chaotic Uber-home story? Each tell one line, then the table votes.",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "Which of you has the more chaotic Uber-home story? Each tell one line, then the table votes."
+    },
+    {
+      "id": "mz-t27",
+      "type": "truth",
+      "mode": "couples",
+      "tone": "flirty",
+      "text": "If you had a free night in Joburg, Durban or Cape Town together tomorrow, where would you actually go? One sentence each.",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "If you had a free night in Joburg, Durban or Cape Town together tomorrow, where would you actually go? One sentence each."
+    },
+    {
+      "id": "mz-t28",
+      "type": "truth",
+      "mode": "couples",
+      "tone": "cheeky",
+      "text": "Who is more likely to say 'sharp, we're leaving' and then order one more plate at shisanyama?",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "Who is more likely to say 'sharp, we're leaving' and then order one more plate at shisanyama?"
+    },
+    {
+      "id": "mz-t29",
+      "type": "truth",
+      "mode": "couples",
+      "tone": "flirty",
+      "text": "What's a braai, jol or Uber story about the two of you that this table doesn't know? Keep it kind, and no one else gets named.",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "What's a braai, jol or Uber story about the two of you that this table doesn't know? Keep it kind, and no one else gets named."
+    },
+    {
+      "id": "mz-t30",
+      "type": "truth",
+      "mode": "couples",
+      "tone": "kinky",
+      "text": "Lights on at the braai, lights low after the club, or amapiano in the dark — you both have to answer, then find a compromise out loud.",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "Lights on at the braai, lights low after the club, or amapiano in the dark — you both have to answer, then find a compromise out loud."
+    },
+    {
+      "id": "mz-k01",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "What's the most unexpected kiss of a night that started at a braai or shisanyama? No names if they're not here.",
+      "pack": "nightout",
+      "couples": false,
+      "preview": true
+    },
+    {
+      "id": "mz-k02",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "Have you ever kissed someone in an Uber home after the club, then sat in silence for the rest of the ride?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k03",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "What's a kiss or almost-kiss from a Joburg, Durban or Cape Town night that you still replay?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k04",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "cheeky",
+      "text": "Have you ever hooked up after a jol and then acted like strangers at the next braai? No names if they're not here.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k05",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "What's the shortest time between 'sharp, we're just dancing' and a kiss?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k06",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "Have you ever gone back for one more kiss at the taxi rank, the parking lot, or the Uber pin — and was it a good idea?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k07",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "cheeky",
+      "text": "What's a dating secret from after a Mzansi night out that is about your own behaviour, not anybody else's?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k08",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "kinky",
+      "text": "Have you ever kissed someone while an amapiano track was playing, and now you can't hear that song in public? No names if they're not here.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k09",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "What's a goodbye kiss after a jol that wasn't really goodbye?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k10",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "cheeky",
+      "text": "Have you ever used 'my Uber is two minutes away' to get one more kiss — or to escape one?",
+      "pack": "nightout",
+      "couples": false
+    }
+  ],
+  "dares": [
+    {
+      "id": "mz-d01",
+      "type": "dare",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Teach the table your best amapiano step for fifteen seconds. No touching anyone who hasn't clearly agreed.",
+      "pack": "nightout",
+      "couples": false,
+      "preview": true
+    },
+    {
+      "id": "mz-d02",
+      "type": "dare",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Do your 'I've just arrived at the braai' entrance, including the greeting.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d03",
+      "type": "dare",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Order, out loud, your full shisanyama plate like you're at the counter. Don't leave anything off.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d04",
+      "type": "dare",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Give a dramatic toast to 'the Uber that actually arrived.'",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d05",
+      "type": "dare",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Show the table how you say 'yoh' when the song is too good, then how you say 'eish' the next morning.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d06",
+      "type": "dare",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Map a perfect night out — braai, jol, Uber home — in three beats, and include one flirty or romantic hint.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d07",
+      "type": "dare",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Let the table vote: are you more Joburg chaos, Durban humidity, or Cape Town 'quick one'? Defend yourself in one sentence.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d08",
+      "type": "dare",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Hum or play fifteen seconds of an amapiano track (or any song) that would get you back on the floor.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d09",
+      "type": "dare",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Hold eye contact with the person on your left for ten seconds, then tell them, in one line, where you'd take them for a late shisanyama. No touching.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d10",
+      "type": "dare",
+      "mode": "spicy",
+      "tone": "cheeky",
+      "text": "Do your 'the taxi is leaving' sprint in place for five seconds, then freeze like you just remembered a plus-one.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d11",
+      "type": "dare",
+      "mode": "nofilter",
+      "tone": "cheeky",
+      "text": "Tell the table your most 'shame' moment from a night out, in thirty seconds, without naming anyone who isn't playing.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d12",
+      "type": "dare",
+      "mode": "nofilter",
+      "tone": "kinky",
+      "text": "Describe, without being graphic, the atmosphere of a private night that starts after the Uber home: light, music, and one rule.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d13",
+      "type": "dare",
+      "mode": "nofilter",
+      "tone": "flirty",
+      "text": "The table picks 'in charge of the aux' or 'passenger princess for the Uber'. Act out a fifteen-second greeting in that role. No touching.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d14",
+      "type": "dare",
+      "mode": "nofilter",
+      "tone": "cheeky",
+      "text": "Confess, in one sentence, a night-out habit you keep promising to retire. The table votes whether they believe you.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d15",
+      "type": "dare",
+      "mode": "couples",
+      "tone": "flirty",
+      "text": "If you both agree, slow-dance to an amapiano groove (or hum one) for twenty seconds. If either person says no, do a dramatic side-by-side two-step instead.",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "If you both agree, slow-dance to an amapiano groove (or hum one) for twenty seconds. If either person says no, do a dramatic side-by-side two-step instead."
+    },
+    {
+      "id": "mz-d16",
+      "type": "dare",
+      "mode": "couples",
+      "tone": "cheeky",
+      "text": "Plan a braai-to-jol night together, alternating sentences. It must include one flirty hint and a plan for the Uber home.",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "Plan a braai-to-jol night together, alternating sentences. It must include one flirty hint and a plan for the Uber home."
+    },
+    {
+      "id": "mz-d17",
+      "type": "dare",
+      "mode": "couples",
+      "tone": "flirty",
+      "text": "Facing each other, each give a twenty-second compliment that starts with something from a night out you've shared — or would like to. No touching unless both clearly agree.",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "Facing each other, each give a twenty-second compliment that starts with something from a night out you've shared — or would like to. No touching unless both clearly agree."
+    },
+    {
+      "id": "mz-d18",
+      "type": "dare",
+      "mode": "couples",
+      "tone": "cheeky",
+      "text": "Together, invent a secret handshake for 'the Uber is downstairs'. Perform it once. Either of you may skip the contact and do an air version.",
+      "pack": "nightout",
+      "couples": true,
+      "couplesText": "Together, invent a secret handshake for 'the Uber is downstairs'. Perform it once. Either of you may skip the contact and do an air version."
+    },
+    {
+      "id": "mz-d19",
+      "type": "dare",
+      "mode": "warmup",
+      "tone": "cheeky",
+      "text": "Draw, in the air or on a napkin, a map from the braai to the jol to home. Present it like a tour guide.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-d20",
+      "type": "dare",
+      "mode": "spicy",
+      "tone": "flirty",
+      "text": "Give the person on your right a tasteful nickname inspired by a night out (no rude names). They may refuse it.",
+      "pack": "nightout",
+      "couples": false
+    }
+  ],
+  "kissandtell": [
+    {
+      "id": "mz-k01",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "What's the most unexpected kiss of a night that started at a braai or shisanyama? No names if they're not here.",
+      "pack": "nightout",
+      "couples": false,
+      "preview": true
+    },
+    {
+      "id": "mz-k02",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "Have you ever kissed someone in an Uber home after the club, then sat in silence for the rest of the ride?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k03",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "What's a kiss or almost-kiss from a Joburg, Durban or Cape Town night that you still replay?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k04",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "cheeky",
+      "text": "Have you ever hooked up after a jol and then acted like strangers at the next braai? No names if they're not here.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k05",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "What's the shortest time between 'sharp, we're just dancing' and a kiss?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k06",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "Have you ever gone back for one more kiss at the taxi rank, the parking lot, or the Uber pin — and was it a good idea?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k07",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "cheeky",
+      "text": "What's a dating secret from after a Mzansi night out that is about your own behaviour, not anybody else's?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k08",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "kinky",
+      "text": "Have you ever kissed someone while an amapiano track was playing, and now you can't hear that song in public? No names if they're not here.",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k09",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "flirty",
+      "text": "What's a goodbye kiss after a jol that wasn't really goodbye?",
+      "pack": "nightout",
+      "couples": false
+    },
+    {
+      "id": "mz-k10",
+      "type": "truth",
+      "mode": "kissandtell",
+      "tone": "cheeky",
+      "text": "Have you ever used 'my Uber is two minutes away' to get one more kiss — or to escape one?",
+      "pack": "nightout",
+      "couples": false
+    }
+  ],
+  "previewIds": [
+    "mz-t01",
+    "mz-k01",
+    "mz-d01"
+  ],
+  "aliases": [
+    "mzansi"
+  ]
+}

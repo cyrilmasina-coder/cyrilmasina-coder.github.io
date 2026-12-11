@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Afro Vibe — signing you in</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0c0c0f; color: #f4efe6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; }
+  main { max-width: 420px; padding: 24px; }
+  h1 { color: #FFB612; font-size: 24px; }
+  a.btn { display: block; margin: 12px 0; padding: 14px; border-radius: 12px; font-weight: 700; text-decoration: none; }
+  .app { background: #FFB612; color: #111; }
+  .web { border: 1px solid #3a3640; color: #f4efe6; }
+  p { color: #b9b2a6; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="t">Signing you in…</h1>
+  <p id="m">Opening the Afro Vibe app.</p>
+  <a class="btn app" id="openApp" href="#">Open Afro Vibe app</a>
+  <a class="btn web" id="openWeb" href="/">Continue on the web instead</a>
+</main>
+<script>
+(function () {
+  var frag = (location.hash || '').replace(/^#/, '');
+  var q = (location.search || '').replace(/^\?/, '');
+  var params = new URLSearchParams(frag || q);
+  var err = params.get('error_description') || params.get('error');
+  var appUrl = 'afrovibe://auth' + (frag ? '#' + frag : (q ? '?' + q : ''));
+  document.getElementById('openApp').href = appUrl;
+  document.getElementById('openWeb').href = '/' + (frag ? '#' + frag : (q ? '?' + q : ''));
+  if (err) {
+    document.getElementById('t').textContent = 'That sign-in link did not work';
+    document.getElementById('m').textContent = err.replace(/\+/g, ' ') + '. Links expire after a while — request a new one in the app.';
+    document.getElementById('openApp').style.display = 'none';
+    return;
+  }
+  if (params.get('access_token') || params.get('code') || params.get('token_hash')) {
+    setTimeout(function () { location.href = appUrl; }, 150);
+    document.getElementById('m').textContent = 'If the app does not open, tap the gold button. On a computer, continue on the web.';
+  } else {
+    document.getElementById('t').textContent = 'Afro Vibe';
+    document.getElementById('m').textContent = 'Nothing to sign in here. Open the app and request a new email.';
+  }
+})();
+</script>
+</body>
+</html>

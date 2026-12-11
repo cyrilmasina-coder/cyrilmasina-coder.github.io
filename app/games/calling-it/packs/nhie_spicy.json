@@ -1,0 +1,456 @@
+{
+  "id": "nhiespicy",
+  "sku": "pack_nhie_spicy",
+  "playSku": "pack_nhie_spicy",
+  "stripePriceId": null,
+  "title": "Spicy 18+",
+  "blurb": "The paid Never Have I Ever round. Scandalous, taboo-ish confessions — cheating, exes, friends’ partners, risky hookups and secrets. Adult, not explicit.",
+  "price": {
+    "gbp": 2.99,
+    "zar": 59,
+    "label": "£2.99 (R59)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "nhie21",
+    "nhie56",
+    "nhie65"
+  ],
+  "counts": {
+    "statements": 48
+  },
+  "never": [
+    {
+      "id": "nhie21",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 21,
+      "text": "Never have I ever hooked up with someone whose last name I never learned.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie22",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 22,
+      "text": "Never have I ever had a one-night stand that turned into a relationship.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie23",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 23,
+      "text": "Never have I ever sent a risky photo I later regretted.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie24",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 24,
+      "text": "Never have I ever had sex in a semi-public place.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie25",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 25,
+      "text": "Never have I ever fantasized about someone in this room.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie26",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 26,
+      "text": "Never have I ever kissed someone I probably shouldn’t have.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie27",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 27,
+      "text": "Never have I ever played truth or dare and lied about a dare I didn’t do.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie28",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 28,
+      "text": "Never have I ever gone home with someone I met that same night.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie29",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 29,
+      "text": "Never have I ever had a friends-with-benefits situation that got complicated.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie30",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 30,
+      "text": "Never have I ever lied to a partner about where I was.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie31",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 31,
+      "text": "Never have I ever been caught doing something I definitely should not have been doing.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie32",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 32,
+      "text": "Never have I ever had sex in someone else’s house without permission to be there.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie33",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 33,
+      "text": "Never have I ever made up an excuse to end a date early.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie34",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 34,
+      "text": "Never have I ever done something on a dare I never admitted to afterward.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie35",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 35,
+      "text": "Never have I ever had a drunk kiss with someone I’d sober-kiss again.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie36",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 36,
+      "text": "Never have I ever stayed in a relationship longer than I should have because the sex was good.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie37",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 37,
+      "text": "Never have I ever had a secret second phone or account.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie38",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 38,
+      "text": "Never have I ever told someone “I love you” and not fully meant it.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie39",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 39,
+      "text": "Never have I ever done something in a hotel room I’d never do at home.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie40",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 40,
+      "text": "Never have I ever matched with someone on an app and then seen them in real life awkwardly.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie56",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 56,
+      "text": "Never have I ever had a crush on a friend’s partner.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie57",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 57,
+      "text": "Never have I ever had sex with my friend.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie58",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 58,
+      "text": "Never have I ever had sex with my best friend’s girlfriend/boyfriend.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie59",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 59,
+      "text": "Never have I ever hooked up with an ex while I was seeing someone else.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie60",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 60,
+      "text": "Never have I ever kissed two people in the same friend group.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie61",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 61,
+      "text": "Never have I ever gone back to an ex the same week I said I was done for good.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie62",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 62,
+      "text": "Never have I ever hooked up with someone my friend told me to stay away from.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie63",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 63,
+      "text": "Never have I ever kept a dating app while I was in a relationship.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie64",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 64,
+      "text": "Never have I ever slept with someone and pretended it never happened the next day.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie65",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 65,
+      "text": "Never have I ever hooked up with a friend’s ex.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie66",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 66,
+      "text": "Never have I ever sent a flirty text I deleted immediately after.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie67",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 67,
+      "text": "Never have I ever kissed someone who was already in a relationship.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie68",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 68,
+      "text": "Never have I ever had a secret hookup I still haven’t told this table about.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie69",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 69,
+      "text": "Never have I ever cheated and asked a friend to cover for me.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie70",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 70,
+      "text": "Never have I ever hooked up with the person I was meant to be introducing to a friend.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie71",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 71,
+      "text": "Never have I ever gone home with my ex’s friend.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie72",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 72,
+      "text": "Never have I ever started something with someone who was “on a break.”",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie73",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 73,
+      "text": "Never have I ever hooked up with two people who knew each other and hoped they never talked.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie74",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 74,
+      "text": "Never have I ever used “we’re just friends” to hide that we weren’t.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie75",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 75,
+      "text": "Never have I ever kissed a friend’s sibling.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie76",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 76,
+      "text": "Never have I ever stayed the night after saying I was only coming over to talk.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie77",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 77,
+      "text": "Never have I ever hooked up with someone from work and sworn we’d never mention it.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie78",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 78,
+      "text": "Never have I ever answered an ex’s late-night text when I knew I shouldn’t.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie79",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 79,
+      "text": "Never have I ever had a regular hookup I kept calling a one-off.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie80",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 80,
+      "text": "Never have I ever texted someone I was into while sitting next to my partner.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie81",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 81,
+      "text": "Never have I ever hooked up with someone I only invited over for “one drink.”",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie82",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 82,
+      "text": "Never have I ever left a party with someone I wasn’t supposed to leave with.",
+      "pack": "nhiespicy"
+    },
+    {
+      "id": "nhie83",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "spicy",
+      "n": 83,
+      "text": "Never have I ever told two people I was exclusive with them at the same time.",
+      "pack": "nhiespicy"
+    }
+  ]
+}

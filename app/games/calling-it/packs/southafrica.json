@@ -1,0 +1,451 @@
+{
+  "id": "southafrica",
+  "sku": "pack_southafrica",
+  "playSku": "pack_southafrica",
+  "stripePriceId": null,
+  "title": "South Africa",
+  "blurb": "Home, pride and a little cheek. Amapiano, taxis, family pots, school days and the sayings you still hear in your own voice. For the table at home, and the one abroad that misses it.",
+  "flag": "🇿🇦",
+  "group": "country",
+  "country": "za",
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "southafrica-t02",
+    "southafrica-t08",
+    "southafrica-n10"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "southafrica-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's the one home-cooked meal that would make you cancel plans and come through?"
+    },
+    {
+      "id": "southafrica-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Which amapiano track still gets you up, even when you swore you were sitting this one out?"
+    },
+    {
+      "id": "southafrica-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's a school-day memory that still makes you laugh out loud?"
+    },
+    {
+      "id": "southafrica-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Which saying from a parent or gogo do you still hear in your own voice?"
+    },
+    {
+      "id": "southafrica-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's your honest order at a spaza or corner shop when you miss home?"
+    },
+    {
+      "id": "southafrica-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Joburg, Durban or Cape Town — which one feels most like a version of you, and why?"
+    },
+    {
+      "id": "southafrica-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's a TV show or soapie you grew up on, and do you still know a character's business?"
+    },
+    {
+      "id": "southafrica-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Have you ever explained 'now-now' to someone and watched them wait far too long?"
+    },
+    {
+      "id": "southafrica-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's a braai rule you will not compromise on?"
+    },
+    {
+      "id": "southafrica-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Which taxi route or rank still lives in your body — the sounds, the timing, the shortcuts?"
+    },
+    {
+      "id": "southafrica-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Have you ever packed rooibos, biltong or spices in a suitcase 'just in case'?"
+    },
+    {
+      "id": "southafrica-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's a school uniform memory that still stings, or still makes you proud?"
+    },
+    {
+      "id": "southafrica-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Which local song first made you feel proud of the sound of home?"
+    },
+    {
+      "id": "southafrica-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's the most 'sharp, I'll be there' you've said while you were definitely still at home?"
+    },
+    {
+      "id": "southafrica-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Have you ever two-stepped with someone when the amapiano dropped and hoped the song wouldn't end?"
+    },
+    {
+      "id": "southafrica-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's a nickname you only get when you're back with family?"
+    },
+    {
+      "id": "southafrica-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Which aroma — a pot on the stove, rain on hot tar, hair oil — takes you home in one second?"
+    },
+    {
+      "id": "southafrica-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Have you ever had a wedding-weekend or December crush you didn't act on?"
+    },
+    {
+      "id": "southafrica-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "What's a respectful greeting you were taught, and do you still use it?"
+    },
+    {
+      "id": "southafrica-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Tell a proud, small story of a time home showed up for you."
+    }
+  ],
+  "dares": [
+    {
+      "id": "southafrica-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Hum the first line of a song you grew up on, and let the table guess it."
+    },
+    {
+      "id": "southafrica-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Teach two steps of the dance you do when the right track plays. Keep it at the table."
+    },
+    {
+      "id": "southafrica-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Say a proper howzit or greeting to Player 2, the way you were taught."
+    },
+    {
+      "id": "southafrica-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Describe your perfect plate from home in one mouth-watering sentence."
+    },
+    {
+      "id": "southafrica-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Do your best taxi-marshall or rank call for five seconds — no insults, just the music of it."
+    },
+    {
+      "id": "southafrica-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Give the table your most honest 'eish' and the story that earned it, in one line."
+    },
+    {
+      "id": "southafrica-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Mimic the way a parent used to call your name from another room. Keep it kind."
+    },
+    {
+      "id": "southafrica-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Name three things you would pack to take home, or to bring back from home, in ten seconds."
+    },
+    {
+      "id": "southafrica-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Toast the table in the most South African way you can, in one sentence."
+    },
+    {
+      "id": "southafrica-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Show your 'I'm on my way' face, then your 'I am still in the driveway' face."
+    },
+    {
+      "id": "southafrica-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Pick a city or town you love and sell it to the table in fifteen seconds, with pride."
+    },
+    {
+      "id": "southafrica-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Do a respectful, five-second version of a celebration dance you actually know."
+    },
+    {
+      "id": "southafrica-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Say a family saying, then translate it for anyone who doesn't know it."
+    },
+    {
+      "id": "southafrica-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Let the table give you a hometown nickname for the rest of this round. You may veto one."
+    },
+    {
+      "id": "southafrica-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "southafrica",
+      "text": "Point to the player who would survive a long taxi queue with the most grace, and say why, kindly."
+    }
+  ],
+  "never": [
+    {
+      "id": "southafrica-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 1,
+      "text": "Never have I ever said 'I'm coming now-now' when I had not even started getting ready."
+    },
+    {
+      "id": "southafrica-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 2,
+      "text": "Never have I ever danced until the last amapiano track and still asked for one more."
+    },
+    {
+      "id": "southafrica-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 3,
+      "text": "Never have I ever argued, with my whole chest, about the right way to make pap or a pot at home."
+    },
+    {
+      "id": "southafrica-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 4,
+      "text": "Never have I ever cried at the airport, or the rank, because home was getting smaller behind me."
+    },
+    {
+      "id": "southafrica-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 5,
+      "text": "Never have I ever pretended I didn't hear my name when a parent used the full one."
+    },
+    {
+      "id": "southafrica-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 6,
+      "text": "Never have I ever missed a taxi because I was still saying goodbye."
+    },
+    {
+      "id": "southafrica-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 7,
+      "text": "Never have I ever gone back for a second plate and styled it as 'just a taste'."
+    },
+    {
+      "id": "southafrica-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 8,
+      "text": "Never have I ever felt taller hearing our anthem, or a choir, in a room full of strangers."
+    },
+    {
+      "id": "southafrica-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 9,
+      "text": "Never have I ever sent a voice note home that was mostly me laughing and not explaining."
+    },
+    {
+      "id": "southafrica-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 10,
+      "text": "Never have I ever had a slow look across a braai or a dance floor that I still think about."
+    },
+    {
+      "id": "southafrica-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 11,
+      "text": "Never have I ever worn a team or school jersey like it was a love language."
+    },
+    {
+      "id": "southafrica-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 12,
+      "text": "Never have I ever promised a small visit and stayed the whole weekend."
+    },
+    {
+      "id": "southafrica-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 13,
+      "text": "Never have I ever taught someone abroad how to say a word from home, then corrected the pronunciation twice."
+    },
+    {
+      "id": "southafrica-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 14,
+      "text": "Never have I ever kept a bottle of something from home in the kitchen like it was treasure."
+    },
+    {
+      "id": "southafrica-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "southafrica",
+      "n": 15,
+      "text": "Never have I ever kissed someone on a night that started with 'we're only going for one'."
+    }
+  ],
+  "aliases": [
+    "za"
+  ]
+}

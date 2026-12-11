@@ -1,0 +1,448 @@
+{
+  "id": "goduka",
+  "sku": "pack_goduka",
+  "playSku": "pack_goduka",
+  "stripePriceId": null,
+  "title": "Goduka",
+  "blurb": "December, the long road home, taxis and family rooms, umgidi, festive plates and the hug at the door. For anyone who knows what it means to go home for the holidays.",
+  "flag": "🇿🇦",
+  "group": "nights",
+  "country": "za",
+  "price": {
+    "gbp": 1.49,
+    "zar": 29,
+    "label": "£1.49 (R29)"
+  },
+  "status": "coming_soon",
+  "previewIds": [
+    "goduka-t01",
+    "goduka-t02",
+    "goduka-n02"
+  ],
+  "counts": {
+    "truths": 20,
+    "dares": 15,
+    "never": 15
+  },
+  "truths": [
+    {
+      "id": "goduka-t01",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's the first thing you want when you finally get home in December, besides a hug?"
+    },
+    {
+      "id": "goduka-t02",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Taxi, bus, car or plane — what's your December journey story, the honest version?"
+    },
+    {
+      "id": "goduka-t03",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's a family-room or sharing-a-bed-with-cousins memory you can laugh at now?"
+    },
+    {
+      "id": "goduka-t04",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Which festive or umgidi plate do you look for first when you arrive?"
+    },
+    {
+      "id": "goduka-t05",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Have you ever said you'd be there 'in the afternoon' and arrived with the evening?"
+    },
+    {
+      "id": "goduka-t06",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's a greeting at the door that still undoes you a little?"
+    },
+    {
+      "id": "goduka-t07",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's a December church, braai or family gathering ritual you don't want to lose?"
+    },
+    {
+      "id": "goduka-t08",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Have you ever packed gifts, groceries or a bag of 'things from town' like it was a mission?"
+    },
+    {
+      "id": "goduka-t09",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's a cousin, auntie or gogo line you hear every festive season, on cue?"
+    },
+    {
+      "id": "goduka-t10",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Have you ever had a December crush, a wedding-weekend look, or a dance you still think about?"
+    },
+    {
+      "id": "goduka-t11",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's the hardest part of leaving again after the holidays?"
+    },
+    {
+      "id": "goduka-t12",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's a song that means the road home has started?"
+    },
+    {
+      "id": "goduka-t13",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Have you ever slept the first night home deeper than you have all year?"
+    },
+    {
+      "id": "goduka-t14",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's a respectful thing you make sure to do when you arrive — greet, help, sit, listen?"
+    },
+    {
+      "id": "goduka-t15",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Have you ever missed a connection, a taxi or a turn because December had other plans?"
+    },
+    {
+      "id": "goduka-t16",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Tell a proud, small story of a homecoming that went right."
+    },
+    {
+      "id": "goduka-t17",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's a New Year's or Christmas-week memory you keep close?"
+    },
+    {
+      "id": "goduka-t18",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Have you ever promised you'd stay longer next time, and did you mean it?"
+    },
+    {
+      "id": "goduka-t19",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Which aroma — a pot, a fire, perfume, rain, polish on the floor — says you are home?"
+    },
+    {
+      "id": "goduka-t20",
+      "type": "truth",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "What's something you only eat, wear or say when you're back for December?"
+    }
+  ],
+  "dares": [
+    {
+      "id": "goduka-d01",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Describe the hug at the door in one sentence that could make someone abroad feel it."
+    },
+    {
+      "id": "goduka-d02",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Hum a song that belongs to the road home, and let the table guess the mood."
+    },
+    {
+      "id": "goduka-d03",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Greet Player 2 the way you greet family when you first walk in. Keep it warm."
+    },
+    {
+      "id": "goduka-d04",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Name three things you would pack in the bag from town."
+    },
+    {
+      "id": "goduka-d05",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Do your 'we're almost there' voice, then your 'we have been almost there for an hour' voice."
+    },
+    {
+      "id": "goduka-d06",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Toast to those who travel home, and those who wait with the pot on."
+    },
+    {
+      "id": "goduka-d07",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Teach two dance steps you would actually do at a festive gathering or umgidi, with respect."
+    },
+    {
+      "id": "goduka-d08",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Say a blessing or a kind wish you would offer at the table in December."
+    },
+    {
+      "id": "goduka-d09",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Sell the feeling of arriving — the sounds, the light, the people — in fifteen seconds."
+    },
+    {
+      "id": "goduka-d10",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Kindly mimic a relative calling you to come and eat. No mockery, just love."
+    },
+    {
+      "id": "goduka-d11",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Let the table guess whether you're a 'arrive in the day' or 'arrive after dark' person, then confess."
+    },
+    {
+      "id": "goduka-d12",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Offer a one-line thank you to the person who always keeps a plate for late arrivals."
+    },
+    {
+      "id": "goduka-d13",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Point to the player who would be most useful on a long December journey, and say why, kindly."
+    },
+    {
+      "id": "goduka-d14",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Describe your first plate at home, slowly."
+    },
+    {
+      "id": "goduka-d15",
+      "type": "dare",
+      "tone": "cheeky",
+      "mode": "warmup",
+      "pack": "goduka",
+      "text": "Give the table a gentle 'travel well' as if someone is leaving in the morning."
+    }
+  ],
+  "never": [
+    {
+      "id": "goduka-n01",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 1,
+      "text": "Never have I ever said I was close when the journey still had a long chapter left."
+    },
+    {
+      "id": "goduka-n02",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 2,
+      "text": "Never have I ever cried, just a little, when the homestead or the street came into view."
+    },
+    {
+      "id": "goduka-n03",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 3,
+      "text": "Never have I ever eaten like I had been starving for the whole year."
+    },
+    {
+      "id": "goduka-n04",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 4,
+      "text": "Never have I ever slept in a room that had been rearranged for December guests."
+    },
+    {
+      "id": "goduka-n05",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 5,
+      "text": "Never have I ever danced at a festive gathering until my smart shoes complained."
+    },
+    {
+      "id": "goduka-n06",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 6,
+      "text": "Never have I ever packed a bag from town as if I was delivering a government service."
+    },
+    {
+      "id": "goduka-n07",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 7,
+      "text": "Never have I ever had a December look or a wedding-weekend kiss I still think about."
+    },
+    {
+      "id": "goduka-n08",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 8,
+      "text": "Never have I ever promised to stay longer next year."
+    },
+    {
+      "id": "goduka-n09",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 9,
+      "text": "Never have I ever gone quiet on the road because I was already home in my head."
+    },
+    {
+      "id": "goduka-n10",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 10,
+      "text": "Never have I ever missed a taxi, a bus or a turn in the festive rush."
+    },
+    {
+      "id": "goduka-n11",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 11,
+      "text": "Never have I ever felt like a child again in my parents' or grandparents' house."
+    },
+    {
+      "id": "goduka-n12",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 12,
+      "text": "Never have I ever left with leftovers, a blessing, or both."
+    },
+    {
+      "id": "goduka-n13",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 13,
+      "text": "Never have I ever taken a call from home in December and changed my arrival time."
+    },
+    {
+      "id": "goduka-n14",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 14,
+      "text": "Never have I ever sat in the yard or the kitchen longer than I sat at the 'main' event."
+    },
+    {
+      "id": "goduka-n15",
+      "type": "never",
+      "mode": "neverhaveiever",
+      "round": "mild",
+      "pack": "goduka",
+      "n": 15,
+      "text": "Never have I ever cried on the way back, even if I smiled in the photos."
+    }
+  ]
+}
